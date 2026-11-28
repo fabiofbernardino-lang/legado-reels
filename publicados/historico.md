@@ -1,0 +1,18 @@
+# Histórico de Reels — @legadoheroisdafe
+
+Use este arquivo para não repetir frases, para o rodízio de cores e para controlar a cota de fotos P&B (no máximo ~1 em cada 5, nunca dois seguidos).
+Rodízio de fundos: azul-petroleo → oliva → azul-noite → vinho → verde-musgo → recomeça.
+
+Formato: data | horário | nº viral (se houver) | autor | frase (como na arte) | cor | foto (chave) | P&B? | status
+
+## Produzidos antes da automação (até 24/11/2026)
+- 2026-11-22 | - | 1 | (sem nome) | "Melhor um púlpito vazio do que um vazio no púlpito" | azul-noite | lloydjones1 | não | entregue
+- 2026-11-22 | - | - | C. H. Spurgeon | Melhor fechar os púlpitos do que enchê-los com homens que não conhecem por experiência aquilo que ensinam | vinho | spurgeon | não | entregue
+- 2026-11-22 | - | 109 | A. W. Tozer | Se o barro não se entregar, o oleiro não consegue fazer nada com ele | verde-musgo | tozer | não | entregue
+- 2026-11-22 | - | 52 | Billy Graham | Eu li a última página da Bíblia. No fim, tudo vai terminar bem | azul-petroleo | graham4 | não | entregue
+- 2026-11-24 | - | 73 | John Stott | Se você procura uma definição de amor, não olhe no dicionário. Olhe para o Calvário | oliva | stott1 | não | entregue
+- 2026-11-24 | - | 61 | A. W. Tozer | Antes que um homem possa buscar a Deus, Deus já o buscou primeiro | azul-noite | tozer | não | entregue
+Outras frases já usadas (banco viral): nº 2, 111, 48, 49 (ver SKILL). Também já usados: Sproul "molécula rebelde", Lewis "confortável", Graham "méritos de Cristo".
+Próxima cor do rodízio: vinho.
+
+## Automação
