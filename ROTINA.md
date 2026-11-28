@@ -1,20 +1,22 @@
 # Rotina automática diária — Reels @legadoheroisdafe
 
-Objetivo: todo dia, criar 2 Reels no padrão oficial e agendá-los no Metricool para publicação automática no Instagram (Reel) às 07:45 e 20:00 (America/Sao_Paulo).
+Objetivo: nos dias de publicação (segunda, quarta, sexta e domingo), criar 1 Reels no padrão oficial e agendá-lo no Metricool para publicação automática SÓ no Instagram (Reel) às 20:00 (America/Sao_Paulo).
+
+PLANO GRATUITO DO METRICOOL (decisão do dono em 28/11/2026): limite de 20 publicações por mês. TRAVA: antes de agendar, contar no publicados/historico.md quantos Reels já foram agendados/publicados no mês corrente; se já houver 19, NÃO agendar e avisar o dono (sugerir o upgrade para o Starter). Não publicar no Facebook enquanto estiver no plano gratuito (cada rede conta como uma publicação).
 
 Regras editoriais: seguir integralmente SKILL_reels-legado-da-fe.md (este repositório) — layout modelo 2 (seção 4.0), formato curto de legenda (seção 5.00, 120–160 palavras, frase EU QUERO obrigatória palavra por palavra), critério de aspas (seção 2), banco viral (seção 2B), exegese fiel (seção 5.0), variação P&B (seção 3).
 
 ## Passos
 1. Instalar dependências se faltarem: `pip install --break-system-packages playwright pillow numpy opencv-python-headless` e `python -m playwright install --with-deps chromium`; ffmpeg via apt se faltar.
 2. Ler publicados/historico.md: frases já usadas, última cor, últimos P&B.
-3. Escolher 2 frases do banco viral (seção 2B) ainda não usadas, de autores COM FOTO (seção 1), preferindo maior visualização e autores diferentes entre si e do último post. Evitar temas políticos (pular).
+3. Escolher 1 frase do banco viral (seção 2B) ainda não usadas, de autores COM FOTO (seção 1), preferindo maior visualização e autor diferente do último post. Evitar temas políticos (pular).
 4. Verificar a autoria na fonte primária (WebSearch/WebFetch). Verificada → sem aspas, com nome. Não comprovada → entre aspas, item "sem_autor": true, sem biografia na legenda. Sabidamente de outro autor → pular a frase.
 5. Montar items JSON (id, foto, cor do rodízio, fs 86–92, pw/head_y/gap/dx do autores.json campos m2_*, autor_top 720, linhas com [[dourado]]) e rodar: `python3 lote/compose3.py items.json saida/AAAA-MM-DD`. Conferir a capa (Read) antes de seguir: texto dentro da tela, rosto inteiro.
 6. Vídeo: `ffmpeg -loop 1 -framerate 30 -i capa.png -vf "fade=t=in:st=0:d=0.5,format=yuv420p" -t 10 -r 30 -c:v libx264 -preset slow -crf 14 -tune stillimage -profile:v high -pix_fmt yuv420p -movflags +faststart tmp.mp4` e renomear.
 7. Legenda: formato 5.00; versículo conferido na ARC (bibliaonline.com.br/arc); contar palavras (120–160).
 8. Copiar MP4 e PNG para `reels/AAAA-MM-DD/` e fazer commit + push no main. URL pública: https://raw.githubusercontent.com/<dono>/<repo>/main/reels/AAAA-MM-DD/<arquivo>
-9. Agendar no Metricool (createScheduledPost): blogId da marca do getBrandSettings; providers instagram (+ facebook se conectado); instagramData type REEL, showReelOnFeed true; facebookData type REEL; autoPublish true; media = [URL do MP4]; videoThumbnailUrl = URL do PNG; text = legenda; publicationDate com timezone America/Sao_Paulo. Opcional: audioConfiguration com música instrumental cristã em alta (audioVolume ~30) se a conta permitir; se der erro, agendar sem áudio.
-10. Atualizar publicados/historico.md (linha por Reels, status "agendado" + plannerUrl), commit + push.
-11. Enviar ao dono (SendUserMessage/notificação) um resumo curto: as 2 frases, autores, horários, categoria (verificada/aspas) e links do Metricool.
+9. Agendar no Metricool (createScheduledPost): blogId da marca do getBrandSettings; providers SOMENTE instagram; instagramData type REEL, showReelOnFeed true; autoPublish true; media = [URL do MP4]; videoThumbnailUrl = URL do PNG; text = legenda; publicationDate com timezone America/Sao_Paulo. Opcional: audioConfiguration com música instrumental cristã em alta (audioVolume ~30) se a conta permitir; se der erro, agendar sem áudio.
+10. Atualizar publicados/historico.md (uma linha, status "agendado" + plannerUrl), commit + push.
+11. Enviar ao dono (SendUserMessage/notificação) um resumo curto: a frase, o autor, o horário, quantas publicações do mês já foram usadas (x/20), categoria (verificada/aspas) e links do Metricool.
 
 Se algo falhar (frase sem verificação possível, erro do Metricool, Instagram desconectado), não publicar conteúdo duvidoso: pular para a próxima frase ou avisar o dono.
