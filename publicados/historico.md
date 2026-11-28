@@ -16,4 +16,4 @@ Outras frases já usadas (banco viral): nº 2, 111, 48, 49 (ver SKILL). Também 
 Próxima cor do rodízio: verde-musgo.
 
 ## Automação
-- 2026-11-29 | 19:45 | 53 | Charles Spurgeon | Pela perseverança, o caracol chegou à arca (The Salt-Cellars, 1889) | vinho | spurgeon | não | agendado (1º teste da automação)
+- 2026-11-29 | 19:45 | 53 | Charles Spurgeon | Pela perseverança, o caracol chegou à arca (The Salt-Cellars, 1889) | vinho | spurgeon | não | agendado (1º teste da automação) | https://app.metricool.com/planner/calendar?blogId=7195121&openWithPostUuid=5201035937500188361
