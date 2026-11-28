@@ -20,3 +20,7 @@ Regras editoriais: seguir integralmente SKILL_reels-legado-da-fe.md (este reposi
 11. Enviar ao dono (SendUserMessage/notificação) um resumo curto: a frase, o autor, o horário, quantas publicações do mês já foram usadas (x/20), categoria (verificada/aspas) e links do Metricool.
 
 Se algo falhar (frase sem verificação possível, erro do Metricool, Instagram desconectado), não publicar conteúdo duvidoso: pular para a próxima frase ou avisar o dono.
+
+## Regras adicionais do dono (28/11/2026)
+- FRASE FÁCIL DE ENTENDER na primeira leitura, por qualquer pessoa: nada de metáforas obscuras ou referências que exijam explicação (ex.: "o caracol chegou à arca" foi rejeitada). Se o banco viral não tiver frase assim, pesquisar na internet frases cristãs virais e fáceis (mesmo que a autoria não seja confirmada), seguindo o critério de aspas: não comprovada = entre aspas, sem nome na arte, sem biografia.
+- NÃO citar dia da semana nem "fim de semana" na legenda (nem em hashtags). Reels temáticos de fim de semana só quando o dono pedir.
