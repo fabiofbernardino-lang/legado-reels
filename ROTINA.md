@@ -1,6 +1,6 @@
 # Rotina automática diária — Reels @legadoheroisdafe
 
-Objetivo: nos dias de publicação (segunda, quarta, sexta e domingo), criar 1 Reels no padrão oficial e agendá-lo no Metricool para publicação automática SÓ no Instagram (Reel) às 20:00 (America/Sao_Paulo).
+Objetivo: nos dias de publicação (segunda, quarta, sexta e domingo), criar 1 Reels no padrão oficial e agendá-lo no Metricool para publicação automática SÓ no Instagram (Reel) às 19:45 (America/Sao_Paulo; horário escolhido pelo dono em 28/11/2026).
 
 PLANO GRATUITO DO METRICOOL (decisão do dono em 28/11/2026): limite de 20 publicações por mês. TRAVA: antes de agendar, contar no publicados/historico.md quantos Reels já foram agendados/publicados no mês corrente; se já houver 19, NÃO agendar e avisar o dono (sugerir o upgrade para o Starter). Não publicar no Facebook enquanto estiver no plano gratuito (cada rede conta como uma publicação).
 
