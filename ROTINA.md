@@ -24,3 +24,6 @@ Se algo falhar (frase sem verificação possível, erro do Metricool, Instagram 
 ## Regras adicionais do dono (28/11/2026)
 - FRASE FÁCIL DE ENTENDER na primeira leitura, por qualquer pessoa: nada de metáforas obscuras ou referências que exijam explicação (ex.: "o caracol chegou à arca" foi rejeitada). Se o banco viral não tiver frase assim, pesquisar na internet frases cristãs virais e fáceis (mesmo que a autoria não seja confirmada), seguindo o critério de aspas: não comprovada = entre aspas, sem nome na arte, sem biografia.
 - NÃO citar dia da semana nem "fim de semana" na legenda (nem em hashtags). Reels temáticos de fim de semana só quando o dono pedir.
+- LINHA DE SEGUIR OBRIGATÓRIA (decisão do dono em 30/11/2026), exatamente assim, seguida do link na linha de baixo:
+  👇Siga para mais frases que edificam🙏
+  https://www.instagram.com/legadoheroisdafe/
