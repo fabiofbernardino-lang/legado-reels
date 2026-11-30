@@ -35,7 +35,7 @@ FONTS=f"""@font-face{{font-family:SS6;src:url('{b64f('SourceSerif4-600.ttf','fon
 CSS="""html,body{margin:0;width:1080px;height:1920px;background:transparent}
 #q{position:absolute;left:70px;width:940px;top:__TOP__px;text-align:__AL__;font-family:SS5;font-size:__FS__px;line-height:1.1;white-space:nowrap;color:#F3EEE2;letter-spacing:-0.6px;text-shadow:0 2px 12px rgba(0,0,0,.45)}
 #q .g{color:#E9B94C;font-family:SS6}
-#q .G{color:#E9B94C;font-family:SS7;font-size:1.45em;line-height:1.0;letter-spacing:-1px}
+#q .gb{color:#E9B94C;font-family:SS7;font-size:1.45em;line-height:1.0;letter-spacing:-1px}
 #a{position:absolute;left:0;width:1080px;text-align:__AL__;font-family:SSI5;font-size:50px;color:#EAD9AE;display:flex;align-items:center;gap:26px}
 #a.c{justify-content:center} #a.l{left:70px;width:auto;color:#D9B867}
 #a .ln{display:inline-block;width:120px;height:2px;background:linear-gradient(90deg,rgba(217,184,103,0),rgba(217,184,103,.85))}
@@ -44,7 +44,7 @@ CSS="""html,body{margin:0;width:1080px;height:1920px;background:transparent}
 #b .ln{display:inline-block;width:120px;height:2px;background:rgba(217,184,103,.7)}"""
 def fmt(line):
     out=line
-    for o,c,cl in (('{{','}}','G'),('[[',']]','g')):
+    for o,c,cl in (('{{','}}','gb'),('[[',']]','g')):
         res='';i=0
         while True:
             a=out.find(o,i)
