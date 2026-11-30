@@ -13,7 +13,8 @@ Formato: data | horário | nº viral (se houver) | autor | frase (como na arte) 
 - 2026-11-24 | - | 73 | John Stott | Se você procura uma definição de amor, não olhe no dicionário. Olhe para o Calvário | oliva | stott1 | não | entregue
 - 2026-11-24 | - | 61 | A. W. Tozer | Antes que um homem possa buscar a Deus, Deus já o buscou primeiro | azul-noite | tozer | não | entregue
 Outras frases já usadas (banco viral): nº 2, 111, 48, 49 (ver SKILL). Também já usados: Sproul "molécula rebelde", Lewis "confortável", Graham "méritos de Cristo".
-Próxima cor do rodízio: verde-musgo.
+Próxima cor do rodízio: azul-petroleo.
 
 ## Automação
 - 2026-11-29 | 19:45 | 53 | Charles Spurgeon | Pela perseverança, o caracol chegou à arca (The Salt-Cellars, 1889) | vinho | spurgeon | não | agendado (1º teste da automação) | https://app.metricool.com/planner/calendar?blogId=7195121&openWithPostUuid=5201035937500188361
+- 2026-11-30 | 19:45 | 117 | (sem nome; popularmente atribuída a George Müller, não encontrada em fonte primária) | "A fé começa onde o poder do homem termina." | verde-musgo | muller1 | não | agendado
