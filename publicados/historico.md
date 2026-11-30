@@ -17,4 +17,4 @@ Próxima cor do rodízio: azul-petroleo.
 
 ## Automação
 - 2026-11-29 | 19:45 | 53 | Charles Spurgeon | Pela perseverança, o caracol chegou à arca (The Salt-Cellars, 1889) | vinho | spurgeon | não | agendado (1º teste da automação) | https://app.metricool.com/planner/calendar?blogId=7195121&openWithPostUuid=5201035937500188361
-- 2026-11-30 | 19:45 | 117 | (sem nome; popularmente atribuída a George Müller, não encontrada em fonte primária) | "A fé começa onde o poder do homem termina." | verde-musgo | muller1 | não | agendado
+- 2026-11-30 | 19:45 | 117 | (sem nome; popularmente atribuída a George Müller, não encontrada em fonte primária) | "A fé começa onde o poder do homem termina." | verde-musgo | muller1 | não | agendado | https://app.metricool.com/planner/calendar?blogId=7195121&openWithPostUuid=-7606327403139218501
