@@ -27,3 +27,4 @@ Se algo falhar (frase sem verificação possível, erro do Metricool, Instagram 
 - LINHA DE SEGUIR OBRIGATÓRIA (decisão do dono em 30/11/2026), exatamente assim, seguida do link na linha de baixo:
   👇Siga para mais frases que edificam🙏
   https://www.instagram.com/legadoheroisdafe/
+- ORIGEM DA FRASE NA ENTREGA (exigência do dono em 01/12/2026): primeiro usar o banco de frases virais da skill; só buscar fora se não houver frase fácil disponível no banco. Na mensagem ao dono, dizer SEMPRE de onde veio a frase: "banco viral nº X" ou "FORA do banco (motivo)".
