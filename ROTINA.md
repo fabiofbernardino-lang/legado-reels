@@ -28,3 +28,6 @@ Se algo falhar (frase sem verificação possível, erro do Metricool, Instagram 
   👇Siga para mais frases que edificam🙏
   https://www.instagram.com/legadoheroisdafe/
 - ORIGEM DA FRASE NA ENTREGA (exigência do dono em 01/12/2026): primeiro usar o banco de frases virais da skill; só buscar fora se não houver frase fácil disponível no banco. Na mensagem ao dono, dizer SEMPRE de onde veio a frase: "banco viral nº X" ou "FORA do banco (motivo)".
+
+- LINHA EU QUERO (atualizada pelo dono em 02/12/2026), palavra por palavra, com o 🙏 logo após a pergunta e nada no fim:
+  💬 Quer entregar sua vida a Jesus hoje?🙏 Escreva “EU QUERO” e vamos orar por você.

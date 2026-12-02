@@ -253,7 +253,7 @@ Talvez seja o exame que mudou tudo, o filho que se afastou de Deus ou a cadeira 
 
 Mas a última página já foi escrita por Aquele que é “o Princípio e o Fim”. Lá, Deus enxuga toda lágrima e faz novas todas as coisas para o Seu povo (Apocalipse 21:4-6). Não é otimismo: é promessa do Cristo que venceu a morte. E Ele ainda oferece, de graça, a água da vida a quem tem sede.
 
-💬 Quer entregar sua vida a Jesus hoje? Escreva “EU QUERO” e vamos orar por você. 🙏
+💬 Quer entregar sua vida a Jesus hoje?🙏 Escreva “EU QUERO” e vamos orar por você.
 
 📌 Salve para reler no dia difícil e envie para alguém que precisa dessa esperança.
 
@@ -266,7 +266,7 @@ https://www.instagram.com/legadoheroisdafe/
 Regras do Formato Curto (24/11/2026):
 - TAMANHO: mínimo 120 e máximo 160 palavras, sem contar link e hashtags. Contar as palavras antes de entregar e informar o total ao usuário.
 - ESTRUTURA: 👇 pergunta de dor natural → biografia do autor em 1 linha (datas + o que fez; só fatos verificados, números genéricos se não houver fonte) → dor concreta com 2–3 imagens visuais (ex.: "a cadeira vazia na mesa") → virada teológica com o texto bíblico parafraseado fielmente + referência entre parênteses → ponte para a graça/salvação → 💬 EU QUERO → 📌 Salve + envie → 🙏 Siga + link → 5 hashtags.
-- FRASE OBRIGATÓRIA, palavra por palavra, em TODAS as legendas (decisão do usuário em 24/11/2026): 💬 Quer entregar sua vida a Jesus hoje? Escreva “EU QUERO” e vamos orar por você. 🙏
+- FRASE OBRIGATÓRIA, palavra por palavra, em TODAS as legendas (decisão do usuário em 24/11/2026; posição do 🙏 alterada em 02/12/2026: logo após a pergunta, sem espaço, e nada no fim): 💬 Quer entregar sua vida a Jesus hoje?🙏 Escreva “EU QUERO” e vamos orar por você.
 - Pedido único de "📌 Salve…" junto com o envio (salvar é um dos sinais que mais aumentam o alcance).
 - NÃO repetir a frase do vídeo na legenda, nem a linha "— Autor", nem o versículo completo, nem a linha 📖 (a fonte fica registrada internamente e é informada ao usuário na entrega).
 - Frase sem fonte primária (regra das aspas): sem biografia do autor; referir-se a ela como "a frase deste vídeo".
