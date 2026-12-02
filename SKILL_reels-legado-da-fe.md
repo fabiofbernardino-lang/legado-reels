@@ -272,6 +272,7 @@ Regras do Formato Curto (24/11/2026):
 - Frase sem fonte primária (regra das aspas): sem biografia do autor; referir-se a ela como "a frase deste vídeo".
 - Teologia nota 10: versículo conferido na ARC e aplicado no sentido do contexto; esperança fundamentada em Cristo, não em otimismo ("Não é otimismo: é promessa…"); deixar claro quem é o sujeito (ex.: "do Cristo que venceu a morte"); promessas restritas a quem elas pertencem ("para o Seu povo"); salvação apresentada como graça.
 - Emoção nota 10: imagens concretas e visuais; nenhuma frase ambígua (ex.: evitar "olha só", que soa como interjeição); virada clara da dor para a esperança; o convite vem logo depois da graça.
+- PARÁGRAFOS CURTOS (pedido do usuário em 02/12/2026): quando um parágrafo ficar grande (mais de ~3 linhas no celular / ~40 palavras), quebrar em dois para a leitura ficar leve e fluir; ex.: virada teológica com o versículo em um parágrafo e ponte para a graça em Cristo em outro.
 - Frase de empatia "você não está sozinho" é opcional (só em consolo, se couber no limite de palavras).
 - Continuam valendo da seção 5.0: exegese fiel (a–d), adaptação das frases sem perder o sentido, acompanhamento de cada "EU QUERO" e nada de palavras-chave forçadas.
 - Teste sugerido para os próximos 6 Reels: música em alta em volume baixo e collab com conta parceira; comparar com os 6 anteriores antes de fixar.

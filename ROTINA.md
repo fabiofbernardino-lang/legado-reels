@@ -31,3 +31,4 @@ Se algo falhar (frase sem verificação possível, erro do Metricool, Instagram 
 
 - LINHA EU QUERO (atualizada pelo dono em 02/12/2026), palavra por palavra, com o 🙏 logo após a pergunta e nada no fim:
   💬 Quer entregar sua vida a Jesus hoje?🙏 Escreva “EU QUERO” e vamos orar por você.
+- PARÁGRAFOS CURTOS (pedido do dono em 02/12/2026): quando um parágrafo da legenda ficar grande (mais de ~3 linhas no celular / ~40 palavras), quebrar em dois para a leitura ficar leve; ex.: a virada teológica com o versículo em um parágrafo e a ponte para a graça em Cristo em outro.
