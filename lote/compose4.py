@@ -64,6 +64,43 @@ def page(item,fs,body_bg=''):
     else: a=f"<div id='a' class='c'><span class='ln'></span>{nm}<span class='ln r'></span></div>"
     b="<div id='b'><span class='ln'></span>LEGADO DA FÉ<span class='ln'></span></div>"
     return f"<html><head><style>{FONTS}{CSS and css}</style></head><body {body_bg}>{q}{a}{b}</body></html>"
+
+def herois_bg(pg,cx,apex):
+    """Fundo padrão 'Heróis da Fé': salão de igreja em azul-marinho, colunas clássicas nas laterais,
+    arco gótico dourado atrás do herói e luz dourada vinda do alto (como de um vitral)."""
+    R=760; x0=cx-R/2; x1=cx+R/2; ys=apex+0.866*R
+    def coluna(x,w):
+        fl="".join(f'<rect x="{x+12+i*(w-24)/6:.1f}" y="860" width="3" height="1060" fill="#C9A45C" opacity=".07"/>' for i in range(7))
+        return (f'<rect x="{x}" y="770" width="{w}" height="1150" fill="url(#col)"/>{fl}'
+                f'<rect x="{x-18}" y="740" width="{w+36}" height="34" fill="#13263c"/><rect x="{x-18}" y="740" width="{w+36}" height="2" fill="#D9B867" opacity=".35"/>'
+                f'<rect x="{x-8}" y="774" width="{w+16}" height="60" fill="#0f2033"/>'
+                f'<circle cx="{x+6}" cy="804" r="20" fill="none" stroke="#D9B867" stroke-opacity=".25" stroke-width="2"/>'
+                f'<circle cx="{x+w-6}" cy="804" r="20" fill="none" stroke="#D9B867" stroke-opacity=".25" stroke-width="2"/>')
+    def arco(d,sw,op):
+        a=x0+d; b=x1-d; r=R-2*d; ap=apex+d*1.15; s_=ap+0.866*r
+        return f'<path d="M{a},1920 L{a},{s_:.0f} A{r},{r} 0 0 1 {cx},{ap:.0f} A{r},{r} 0 0 1 {b},{s_:.0f} L{b},1920" fill="none" stroke="#D9B867" stroke-width="{sw}" stroke-opacity="{op}"/>'
+    rays="".join(f'<line x1="{cx}" y1="{apex}" x2="{cx+(i-6)*120}" y2="1920" stroke="#E9C67A" stroke-width="40" stroke-opacity=".025"/>' for i in range(13))
+    svg=f"""<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+<linearGradient id="bgd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1B30"/><stop offset=".55" stop-color="#081426"/><stop offset="1" stop-color="#040A14"/></linearGradient>
+<radialGradient id="glow" cx="{cx}" cy="{apex+260}" r="760" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E8B964" stop-opacity=".30"/><stop offset=".45" stop-color="#B9873C" stop-opacity=".10"/><stop offset="1" stop-color="#B9873C" stop-opacity="0"/></radialGradient>
+<linearGradient id="inner" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D3A5C" stop-opacity=".85"/><stop offset="1" stop-color="#0B1B30" stop-opacity=".2"/></linearGradient>
+<linearGradient id="col" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a1828"/><stop offset=".5" stop-color="#132b45"/><stop offset="1" stop-color="#0a1828"/></linearGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 .85  0 0 0 0 .72  0 0 0 0 .45  0 0 0 .10 0"/></filter>
+<filter id="stone"><feTurbulence type="fractalNoise" baseFrequency=".012 .03" numOctaves="4" seed="3"/><feColorMatrix values="0 0 0 0 .3  0 0 0 0 .4  0 0 0 0 .55  0 0 0 .10 0"/></filter>
+<clipPath id="ac"><path d="M{x0},1920 L{x0},{ys:.0f} A{R},{R} 0 0 1 {cx},{apex} A{R},{R} 0 0 1 {x1},{ys:.0f} L{x1},1920 Z"/></clipPath>
+</defs>
+<rect width="1080" height="1920" fill="url(#bgd)"/>
+<rect width="1080" height="1920" filter="url(#stone)"/>
+{coluna(28,120)}{coluna(932,120)}
+<g clip-path="url(#ac)"><rect width="1080" height="1920" fill="url(#inner)"/>{rays}</g>
+<rect width="1080" height="1920" fill="url(#glow)"/>
+{arco(0,3,.75)}{arco(20,1.5,.4)}
+<rect width="1080" height="1920" filter="url(#grain)"/>
+</svg>"""
+    pg.set_content(f"<html><body style='margin:0'>{svg}</body></html>"); pg.wait_for_timeout(300)
+    pg.screenshot(path=S+'lote/_h.png',clip={'x':0,'y':0,'width':1080,'height':1920})
+    return np.array(Image.open(S+'lote/_h.png').convert('RGB')).astype(float)/255
 def build(item,outdir,pg):
     c=AU[item['foto']]; color=COL.get(item.get('cor'),COL['azul-noite'])
     fs=item.get('fs',96)
@@ -96,7 +133,9 @@ def build(item,outdir,pg):
     # vinheta suave na foto (funde com o fundo, como nas referências)
     pv=np.sqrt(((xx-(dx+pw/2))/(W*0.6))**2+((yy-(ptop+ph*0.3))/(H*0.48))**2)
     Pm=Pm*(1-0.42*ss(0.4,1.05,pv))[...,None]
-    if item.get('bg_img'):
+    if item.get('tema')=='herois':
+        bg=herois_bg(pg,int(dx+pw/2+item.get('arco_dx',0)),int(abot+item.get('arco_y',40)))
+    elif item.get('bg_img'):
         # fundo fotográfico (paisagem) desfocado e escurecido, para a frase e o retrato se destacarem
         bi=Image.open(S+item['bg_img'] if not item['bg_img'].startswith('/') else item['bg_img']).convert('RGB')
         sc=max(W/bi.width,H/bi.height); bi=bi.resize((int(bi.width*sc+1),int(bi.height*sc+1)),Image.LANCZOS)
