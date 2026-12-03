@@ -74,6 +74,7 @@ Lista de referência com frases que viralizaram em perfis do nicho (planilha "Fr
 6. Temas políticos (marcados abaixo): avisar o usuário do risco de polêmica antes de produzir.
 7. Priorizar as de maior visualização e as que respondem a uma dor real; não repetir frases já publicadas (marcadas "já usada"). Ao entregar, dizer em qual categoria a frase ficou (verificada ou entre aspas) e mostrar a fonte.
 8. Legenda e layout: padrão oficial (seções 4.0 e 5.0).
+9. ORIGEM DA FRASE — SEMPRE INFORMAR NA ENTREGA (exigência do usuário em 01/12/2026, depois de um Reels do Tim Keller entregue com frase de fora do banco sem aviso): quando o usuário pedir "frase viral", usar PRIMEIRO este banco, conferindo antes as frases do mesmo autor/tema que ainda não foram usadas. Só buscar fora se não houver frase fácil e utilizável aqui. Na entrega, a primeira linha sobre a frase deve dizer de onde ela veio: "Banco viral nº X" ou "FORA do banco viral" + o motivo (ex.: nenhuma frase fácil disponível do autor).
 
 Lista (ordenada por visualizações; formato: nº. frase | autor atribuído | visualizações | observações):
 - 94. Eles não conhecem um Deus que, com um estalar de dedos, muda todo o tabuleiro. | André Mendonça | 1,1 milhão | Tema político; autor fora da base
@@ -211,7 +212,18 @@ Lista (ordenada por visualizações; formato: nº. frase | autor atribuído | vi
 
 ## 4. Padrão visual do Reels (aprovado)
 
-### 4.0 LAYOUT OFICIAL "MODELO 2" (aprovado pelo usuário em 19/11/2026 — "a qualidade e distribuição ficou ótima") — usar em TODOS os Reels novos
+### 4.00 LAYOUT OFICIAL "MODELO 3" (padrão definido pelo usuário em 30/11/2026, a partir de 5 vídeos de referência) — usar em TODOS os Reels novos
+Gerado por lote/compose4.py (repositório GitHub fabiofbernardino-lang/legado-reels). Item: id, foto (chave do autores.json), cor, linhas; opcionais fs, align, pw, dx, head_gap, head_y, pb, sem_autor, nome.
+- Vídeo: 1080×1920, 30 fps, 10 s, arte parada com fade-in de 0,5 s, H.264 CRF 14 -tune stillimage.
+- FRASE NO ALTO: começa em ~95 px do topo e ocupa até ~45% da tela; fonte grande (base 96 px, reduz sozinha até caber), Source Serif 4 Medium (500), entrelinha 1,1, centralizada (ou alinhada à esquerda em frases longas, com align "left").
+- DESTAQUES: [[palavra]] = dourado #E9B94C (semibold); {{palavra}} = dourado em negrito e 1,45x MAIOR. Usar 1–2 palavras grandes por frase (as palavras-chave da mensagem, ex.: {{amor,}} e {{Calvário.}}).
+- AUTOR: logo abaixo da frase, em itálico (~50 px), creme dourado, ENTRE DOIS FILETES dourados finos quando centralizado; "— Nome" quando alinhado à esquerda. Frase não comprovada: entre aspas e sem autor (regra das aspas).
+- FOTO: retrato GRANDE de meio corpo, centralizado, cabeça ~75 px abaixo do nome, largura padrão 1100 px indo até o rodapé (não reduzir a largura quando o corpo vai até a borda da foto original, para não cortar os ombros); vinheta suave fundindo a foto no fundo, halo escuro atrás da figura e rodapé escurecido. Cores originais (P&B só pela regra de variação da seção 3).
+- RODAPÉ: "LEGADO DA FÉ" (~32 px, espaçado) entre dois filetes dourados, a ~1808 px.
+- FUNDO PADRÃO "ESCUDO DA FÉ" (aprovado pelo usuário em 03/12/2026; substitui a textura tingida): item com "tema": "emblema" e "paleta" no rodízio azul-real → carmim → esmeralda → purpura (nunca repetir a cor seguida). Emblema original como marca-d'água SUAVE atrás do herói; o fundo não pode tirar o foco da frase. Fundo de paisagem foi recusado para Reels.
+- Nunca copiar fotos, artes ou a marca dos perfis de referência (ex.: @ecosdoavivamento); só o formato.
+
+### 4.0 LAYOUT ANTERIOR "MODELO 2" (19/11 a 29/11/2026; substituído pelo modelo 3 — só usar se o usuário pedir)
 Baseado nos vídeos de referência enviados pelo usuário (formato de perfis virais), com fotos e marca próprias. Gerado pelo script lote/compose3.py (item: id, foto=chave do autores.json, cor, fs, pw, head_y, gap, dx, autor_top, linhas com [[dourado]]).
 - Vídeo: 1080×1920, 30 fps, 10 s, arte parada com fade-in de 0,5 s, H.264 CRF 14 -tune stillimage, sem áudio.
 - Fonte: Source Serif 4 SemiBold (600), comprimida horizontalmente (scaleX 0,9), ~86–92 px, entrelinha 1,15; texto creme #F3EEE2 com sombra leve; 2–4 palavras-chave em dourado chapado #E9B94C (sem gradiente). Frase ocupa ~85–90% da largura (margem mínima 60 px), 4–6 linhas, centralizada.
@@ -257,7 +269,7 @@ Mas a última página já foi escrita por Aquele que é “o Princípio e o Fim�
 
 📌 Salve para reler no dia difícil e envie para alguém que precisa dessa esperança.
 
-🙏 Siga para mais frases dos heróis da fé 👇
+👇Siga para mais frases que edificam🙏
 https://www.instagram.com/legadoheroisdafe/
 
 #billygraham #esperança #fé #biblia #frasescristãs
@@ -265,8 +277,11 @@ https://www.instagram.com/legadoheroisdafe/
 
 Regras do Formato Curto (24/11/2026):
 - TAMANHO: mínimo 120 e máximo 160 palavras, sem contar link e hashtags. Contar as palavras antes de entregar e informar o total ao usuário.
-- ESTRUTURA: 👇 pergunta de dor natural → biografia do autor em 1 linha (datas + o que fez; só fatos verificados, números genéricos se não houver fonte) → dor concreta com 2–3 imagens visuais (ex.: "a cadeira vazia na mesa") → virada teológica com o texto bíblico parafraseado fielmente + referência entre parênteses → ponte para a graça/salvação → 💬 EU QUERO → 📌 Salve + envie → 🙏 Siga + link → 5 hashtags.
-- FRASE OBRIGATÓRIA, palavra por palavra, em TODAS as legendas (decisão do usuário em 24/11/2026; posição do 🙏 alterada em 02/12/2026: logo após a pergunta, sem espaço, e nada no fim): 💬 Quer entregar sua vida a Jesus hoje?🙏 Escreva “EU QUERO” e vamos orar por você.
+- ESTRUTURA: 👇 pergunta de dor natural → biografia do autor em 1 linha (datas + o que fez; só fatos verificados, números genéricos se não houver fonte) → dor concreta com 2–3 imagens visuais (ex.: "a cadeira vazia na mesa") → virada teológica com o texto bíblico parafraseado fielmente + referência entre parênteses → ponte para a graça/salvação → 💬 EU QUERO → 📌 Salve + envie → 👇Siga para mais frases que edificam🙏 + link → 5 hashtags.
+- FRASE OBRIGATÓRIA, palavra por palavra, em TODAS as legendas (decisão do usuário em 24/11/2026; posição do 🙏 alterada em 02/12/2026: logo após a pergunta, sem espaço, e nada no fim da linha): 💬 Quer entregar sua vida a Jesus hoje?🙏 Escreva “EU QUERO” e vamos orar por você.
+- LINHA DE SEGUIR OBRIGATÓRIA, exatamente assim, em TODAS as legendas (decisão do usuário em 30/11/2026; substitui "🙏 Siga para mais frases dos heróis da fé 👇"), com o link na linha de baixo:
+  👇Siga para mais frases que edificam🙏
+  https://www.instagram.com/legadoheroisdafe/
 - Pedido único de "📌 Salve…" junto com o envio (salvar é um dos sinais que mais aumentam o alcance).
 - NÃO repetir a frase do vídeo na legenda, nem a linha "— Autor", nem o versículo completo, nem a linha 📖 (a fonte fica registrada internamente e é informada ao usuário na entrega).
 - Frase sem fonte primária (regra das aspas): sem biografia do autor; referir-se a ela como "a frase deste vídeo".
@@ -274,6 +289,8 @@ Regras do Formato Curto (24/11/2026):
 - Emoção nota 10: imagens concretas e visuais; nenhuma frase ambígua (ex.: evitar "olha só", que soa como interjeição); virada clara da dor para a esperança; o convite vem logo depois da graça.
 - PARÁGRAFOS CURTOS (pedido do usuário em 02/12/2026): quando um parágrafo ficar grande (mais de ~3 linhas no celular / ~40 palavras), quebrar em dois para a leitura ficar leve e fluir; ex.: virada teológica com o versículo em um parágrafo e ponte para a graça em Cristo em outro.
 - Frase de empatia "você não está sozinho" é opcional (só em consolo, se couber no limite de palavras).
+- FRASE FÁCIL DE ENTENDER (decisão do usuário em 28/11/2026): a frase do vídeo deve ser entendida na primeira leitura por qualquer pessoa; nada de metáforas obscuras ou referências que precisem de explicação (ex.: "Pela perseverança, o caracol chegou à arca" foi rejeitada). Se o banco viral (seção 2B) não tiver frase assim, pesquisar na internet frases cristãs virais e fáceis, mesmo que a autoria não seja confirmada, seguindo o critério de aspas (não comprovada = entre aspas, sem nome na arte, sem biografia).
+- SEM DIA DA SEMANA (decisão do usuário em 28/11/2026): não citar dia da semana nem "fim de semana" na legenda nem nas hashtags. Reels temáticos de fim de semana só quando o usuário pedir; nesse caso a frase e as imagens podem falar de descanso, passeio e trabalho, mas ainda sem nomear o dia.
 - Continuam valendo da seção 5.0: exegese fiel (a–d), adaptação das frases sem perder o sentido, acompanhamento de cada "EU QUERO" e nada de palavras-chave forçadas.
 - Teste sugerido para os próximos 6 Reels: música em alta em volume baixo e collab com conta parceira; comparar com os 6 anteriores antes de fixar.
 
