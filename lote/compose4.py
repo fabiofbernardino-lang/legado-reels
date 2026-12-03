@@ -102,7 +102,8 @@ def herois_bg(pg,cx,apex):
     pg.screenshot(path=S+'lote/_h.png',clip={'x':0,'y':0,'width':1080,'height':1920})
     return np.array(Image.open(S+'lote/_h.png').convert('RGB')).astype(float)/255
 
-def emblema_bg(pg,cx,cy,sc=1.25,seed=5):
+PALETAS={'azul-real':('#1C4A8C','#0B2350','#02081A'),'carmim':('#9E1B22','#4A0A10','#120205'),'esmeralda':('#0F6B4F','#063427','#010D09'),'purpura':('#5B2A86','#2A0F45','#0A0314'),'azul':('#173257','#0A1830','#02060D')}
+def emblema_bg(pg,cx,cy,sc=1.25,seed=5,paleta='azul-real'):
     """Fundo 'Escudo da Fé': emblema dourado original (escudo da fé + espada do Espírito, Ef 6:16-17;
     Bíblia aberta, cruz e louros) brilhando atrás do herói, com raios de glória e partículas douradas."""
     import sys as _s; _s.path.insert(0,S+'emblema'); import emblema as E, random
@@ -110,7 +111,7 @@ def emblema_bg(pg,cx,cy,sc=1.25,seed=5):
     rays="".join(f'<path d="M{cx},{cy} L{cx+1600*math.cos(math.radians(a-2.2)):.0f},{cy+1600*math.sin(math.radians(a-2.2)):.0f} L{cx+1600*math.cos(math.radians(a+2.2)):.0f},{cy+1600*math.sin(math.radians(a+2.2)):.0f} Z" fill="#F3CF74"/>' for a in range(0,360,10))
     dots="".join(f'<circle cx="{rnd.uniform(0,1080):.0f}" cy="{rnd.uniform(0,1920):.0f}" r="{rnd.choice([1.2,1.6,2.2,3])}" fill="#FFE3A0" opacity="{rnd.uniform(.25,.8):.2f}"/>' for _ in range(140))
     svg=f"""<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"><defs>{E.defs()}
-<radialGradient id="base" cx="{cx}" cy="{cy-150}" r="1300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#173257"/><stop offset=".45" stop-color="#0A1830"/><stop offset="1" stop-color="#02060D"/></radialGradient>
+<radialGradient id="base" cx="{cx}" cy="{cy-150}" r="1300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="{PALETAS[paleta][0]}"/><stop offset=".45" stop-color="{PALETAS[paleta][1]}"/><stop offset="1" stop-color="{PALETAS[paleta][2]}"/></radialGradient>
 <radialGradient id="glow" cx="{cx}" cy="{cy-250}" r="700" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFD27A" stop-opacity=".55"/><stop offset=".35" stop-color="#E9A93C" stop-opacity=".22"/><stop offset="1" stop-color="#E9A93C" stop-opacity="0"/></radialGradient>
 <radialGradient id="rm" cx="{cx}" cy="{cy-200}" r="1100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".6" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
 <mask id="raymask"><rect width="1080" height="1920" fill="url(#rm)"/></mask>
@@ -162,7 +163,7 @@ def build(item,outdir,pg):
     Pm=Pm*(1-0.42*ss(0.4,1.05,pv))[...,None]
     if item.get('tema')=='emblema':
         sc=item.get('emb_sc',1.25)
-        bg=emblema_bg(pg,int(dx+pw/2+item.get('arco_dx',0)),int(abot+40+628*sc),sc)
+        bg=emblema_bg(pg,int(dx+pw/2+item.get('arco_dx',0)),int(abot+40+628*sc),sc,paleta=item.get('paleta','azul-real'))
     elif item.get('tema')=='herois':
         bg=herois_bg(pg,int(dx+pw/2+item.get('arco_dx',0)),int(abot+item.get('arco_y',40)))
     elif item.get('bg_img'):
