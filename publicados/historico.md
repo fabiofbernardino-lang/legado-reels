@@ -1,7 +1,7 @@
 # Histórico de Reels — @legadoheroisdafe
 
 Use este arquivo para não repetir frases, para o rodízio de cores e para controlar a cota de fotos P&B (no máximo ~1 em cada 5, nunca dois seguidos).
-Rodízio de fundos: azul-petroleo → oliva → azul-noite → vinho → verde-musgo → recomeça.
+Rodízio de fundos (desde 03/12/2026, tema emblema "Escudo da Fé"): azul-real → carmim → esmeralda → purpura → recomeça. (Antes: azul-petroleo → oliva → azul-noite → vinho → verde-musgo.)
 
 Formato: data | horário | nº viral (se houver) | autor | frase (como na arte) | cor | foto (chave) | P&B? | status
 
@@ -19,4 +19,5 @@ Próxima cor do rodízio: oliva.
 - 2026-11-29 | 19:45 | 53 | Charles Spurgeon | Pela perseverança, o caracol chegou à arca (The Salt-Cellars, 1889) | vinho | spurgeon | não | agendado (1º teste da automação) | https://app.metricool.com/planner/calendar?blogId=7195121&openWithPostUuid=5201035937500188361
 - 2026-11-30 | 19:45 | 117 | (sem nome; popularmente atribuída a George Müller, não encontrada em fonte primária) | "A fé começa onde o poder do homem termina." | verde-musgo | muller1 | não | agendado | https://app.metricool.com/planner/calendar?blogId=7195121&openWithPostUuid=-7606327403139218501
 - 2026-12-02 | manual | 68 | A. W. Tozer | Deus não nos ouve porque a nossa oração é boa. Ele nos ouve porque Ele é bom. (The Knowledge of the Holy, cap. "The Goodness of God") | azul-petroleo | tozer | não | entregue ao dono
-- 2026-12-03 | manual | 26 | C. H. Spurgeon | O Deus que foi suficiente até agora merece a sua confiança até o fim. (Morning and Evening, 4 de março, manhã) | tema herois (novo fundo padrão em teste) | spurgeon | não | entregue ao dono
+- 2026-12-03 | manual | 26 | C. H. Spurgeon | O Deus que foi suficiente até agora merece a sua confiança até o fim. (Morning and Evening, 4 de março, manhã) | emblema carmim | spurgeon | não | entregue ao dono
+Próxima cor do rodízio (tema emblema): esmeralda.
