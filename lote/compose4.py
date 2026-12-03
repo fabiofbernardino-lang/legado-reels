@@ -109,11 +109,11 @@ def emblema_bg(pg,cx,cy,sc=1.25,seed=5,paleta='azul-real'):
     import sys as _s; _s.path.insert(0,S+'emblema'); import emblema as E, random
     rnd=random.Random(seed)
     rays="".join(f'<path d="M{cx},{cy} L{cx+1600*math.cos(math.radians(a-2.2)):.0f},{cy+1600*math.sin(math.radians(a-2.2)):.0f} L{cx+1600*math.cos(math.radians(a+2.2)):.0f},{cy+1600*math.sin(math.radians(a+2.2)):.0f} Z" fill="#F3CF74"/>' for a in range(0,360,10))
-    dots="".join(f'<circle cx="{rnd.uniform(0,1080):.0f}" cy="{rnd.uniform(0,1920):.0f}" r="{rnd.choice([1.2,1.6,2.2,3])}" fill="#FFE3A0" opacity="{rnd.uniform(.25,.8):.2f}"/>' for _ in range(140))
+    dots="".join(f'<circle cx="{rnd.uniform(0,1080):.0f}" cy="{rnd.uniform(0,1920):.0f}" r="{rnd.choice([1.2,1.6,2.2,3])}" fill="#FFE3A0" opacity="{rnd.uniform(.12,.35):.2f}"/>' for _ in range(35))
     svg=f"""<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"><defs>{E.defs()}
 <radialGradient id="base" cx="{cx}" cy="{cy-150}" r="1300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="{PALETAS[paleta][0]}"/><stop offset=".45" stop-color="{PALETAS[paleta][1]}"/><stop offset="1" stop-color="{PALETAS[paleta][2]}"/></radialGradient>
-<radialGradient id="glow" cx="{cx}" cy="{cy-250}" r="700" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFD27A" stop-opacity=".55"/><stop offset=".35" stop-color="#E9A93C" stop-opacity=".22"/><stop offset="1" stop-color="#E9A93C" stop-opacity="0"/></radialGradient>
-<radialGradient id="rm" cx="{cx}" cy="{cy-200}" r="1100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".6" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow" cx="{cx}" cy="{cy-250}" r="700" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFD27A" stop-opacity=".22"/><stop offset=".35" stop-color="#E9A93C" stop-opacity=".08"/><stop offset="1" stop-color="#E9A93C" stop-opacity="0"/></radialGradient>
+<radialGradient id="rm" cx="{cx}" cy="{cy-200}" r="1100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity=".06"/><stop offset=".6" stop-color="#fff" stop-opacity=".02"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
 <mask id="raymask"><rect width="1080" height="1920" fill="url(#rm)"/></mask>
 <filter id="soft"><feGaussianBlur stdDeviation="1.2"/></filter><filter id="bl"><feGaussianBlur stdDeviation="40"/></filter>
 <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .9  0 0 0 0 .8  0 0 0 0 .5  0 0 0 .07 0"/></filter>
@@ -121,8 +121,8 @@ def emblema_bg(pg,cx,cy,sc=1.25,seed=5,paleta='azul-real'):
 <rect width="1080" height="1920" fill="url(#base)"/>
 <g mask="url(#raymask)">{rays}</g>
 <rect width="1080" height="1920" fill="url(#glow)"/>
-<g transform="translate({cx},{cy}) scale({sc})" opacity=".55" filter="url(#bl)">{E.emblema()}</g>
-<g transform="translate({cx},{cy}) scale({sc})" opacity=".92">{E.emblema()}</g>
+<g transform="translate({cx},{cy}) scale({sc})" opacity=".12" filter="url(#bl)">{E.emblema()}</g>
+<g transform="translate({cx},{cy}) scale({sc})" opacity=".16">{E.emblema()}</g>
 <g filter="url(#soft)">{dots}</g>
 <rect width="1080" height="1920" filter="url(#grain)"/>
 </svg>"""
@@ -152,7 +152,7 @@ def build(item,outdir,pg):
     for _ in range(item.get('erode',0)): mk2=mk2.filter(ImageFilter.MinFilter(3))
     mm=np.array(mk2.filter(ImageFilter.GaussianBlur(item.get('blur',1.4)))).astype(float)/255
     hy=item.get('head_y',c.get('m2_head_y',40))
-    ptop=abot+item.get('head_gap',300 if item.get('tema')=='emblema' else 75)-int(hy*pw/src.width); dx=(W-pw)//2+item.get('dx',0)
+    ptop=abot+item.get('head_gap',75)-int(hy*pw/src.width); dx=(W-pw)//2+item.get('dx',0)
     Pm=np.zeros((H,W,3)); MA=np.zeros((H,W))
     y0=max(0,ptop); y1=min(H,ptop+ph); x0=max(0,dx); x1=min(W,dx+pw)
     Pm[y0:y1,x0:x1]=ca[y0-ptop:y1-ptop,x0-dx:x1-dx]; MA[y0:y1,x0:x1]=mm[y0-ptop:y1-ptop,x0-dx:x1-dx]
@@ -162,8 +162,8 @@ def build(item,outdir,pg):
     pv=np.sqrt(((xx-(dx+pw/2))/(W*0.6))**2+((yy-(ptop+ph*0.3))/(H*0.48))**2)
     Pm=Pm*(1-0.42*ss(0.4,1.05,pv))[...,None]
     if item.get('tema')=='emblema':
-        sc=item.get('emb_sc',1.25)
-        bg=emblema_bg(pg,int(dx+pw/2+item.get('arco_dx',0)),int(abot+40+628*sc),sc,paleta=item.get('paleta','azul-real'))
+        sc=item.get('emb_sc',1.15)
+        bg=emblema_bg(pg,int(dx+pw/2+item.get('arco_dx',0)),int(abot+20+628*sc),sc,paleta=item.get('paleta','azul-real'))
     elif item.get('tema')=='herois':
         bg=herois_bg(pg,int(dx+pw/2+item.get('arco_dx',0)),int(abot+item.get('arco_y',40)))
     elif item.get('bg_img'):
