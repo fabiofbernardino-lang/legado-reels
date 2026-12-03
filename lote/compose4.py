@@ -65,7 +65,7 @@ def page(item,fs,body_bg=''):
     b="<div id='b'><span class='ln'></span>LEGADO DA FÉ<span class='ln'></span></div>"
     return f"<html><head><style>{FONTS}{CSS and css}</style></head><body {body_bg}>{q}{a}{b}</body></html>"
 def build(item,outdir,pg):
-    c=AU[item['foto']]; color=COL[item['cor']]
+    c=AU[item['foto']]; color=COL.get(item.get('cor'),COL['azul-noite'])
     fs=item.get('fs',96)
     # mede o bloco de texto e reduz a fonte se passar da largura ou de ~44% da altura
     while True:
@@ -96,7 +96,18 @@ def build(item,outdir,pg):
     # vinheta suave na foto (funde com o fundo, como nas referências)
     pv=np.sqrt(((xx-(dx+pw/2))/(W*0.6))**2+((yy-(ptop+ph*0.3))/(H*0.48))**2)
     Pm=Pm*(1-0.42*ss(0.4,1.05,pv))[...,None]
-    bg=np.clip(np.array(color)[None,None,:]*(0.72+0.3*np.clip(L[...,None]/0.054,0,3)),0,1)*VIG
+    if item.get('bg_img'):
+        # fundo fotográfico (paisagem) desfocado e escurecido, para a frase e o retrato se destacarem
+        bi=Image.open(S+item['bg_img'] if not item['bg_img'].startswith('/') else item['bg_img']).convert('RGB')
+        sc=max(W/bi.width,H/bi.height); bi=bi.resize((int(bi.width*sc+1),int(bi.height*sc+1)),Image.LANCZOS)
+        ox=(bi.width-W)//2+item.get('bg_dx',0); oy=(bi.height-H)//2+item.get('bg_dy',0)
+        bi=bi.crop((ox,oy,ox+W,oy+H)).filter(ImageFilter.GaussianBlur(item.get('bg_blur',5)))
+        bg=np.array(bi).astype(float)/255
+        dark=item.get('bg_dark',0.5)
+        shade=(1-dark)*(1-0.35*(1-ss(0,900,yy)))  # topo mais escuro para a frase
+        bg=bg*shade[...,None]*VIG
+    else:
+        bg=np.clip(np.array(color)[None,None,:]*(0.72+0.3*np.clip(L[...,None]/0.054,0,3)),0,1)*VIG
     halo=np.array(Image.fromarray((MA*255).astype('uint8')).filter(ImageFilter.GaussianBlur(70))).astype(float)/255
     bg=bg*(1-0.32*halo[...,None]); bg=bg*(1-MA[...,None])+Pm*MA[...,None]
     bg=bg*(1-0.8*ss(1580,1920,yy))[...,None]
