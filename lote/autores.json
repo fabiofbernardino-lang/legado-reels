@@ -102,14 +102,16 @@
  },
  "spurgeon": {
   "nome": "Charles Spurgeon",
-  "src": "d5/src.png",
-  "mask": "d5/mask.png",
+  "src": "d5/src_hd.png",
+  "mask": "d5/mask_hd.png",
   "lo": 1,
   "pw": 1080,
   "ph": 1392,
   "top": 668,
   "dx": -30,
-  "ref": 730
+  "ref": 730,
+  "m2_head_y": 80,
+  "obs": "src_hd: ampliada 2x com super-resolução EDSR (03/12/2026) a partir de d5/src.png (720 px)"
  },
  "graham3": {
   "nome": "Billy Graham",

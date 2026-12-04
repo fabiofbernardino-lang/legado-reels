@@ -56,7 +56,7 @@ def fmt(line):
     return out
 def page(item,fs,body_bg=''):
     al=item.get('align','center')
-    css=CSS.replace('__TOP__',str(item.get('top',95))).replace('__AL__',al).replace('__FS__',str(fs))
+    css=CSS.replace('__TOP__',str(item.get('top',150))).replace('__AL__',al).replace('__FS__',str(fs))
     q="<div id='q'>"+"<br>".join(fmt(l) for l in item['linhas'])+"</div>"
     nm=item.get('nome',AU[item['foto']]['nome'])
     if item.get('sem_autor'): a=''
@@ -138,7 +138,7 @@ def build(item,outdir,pg):
         m=pg.evaluate("""()=>{const q=document.getElementById('q');const r=q.getBoundingClientRect();
           let w=q.scrollWidth+70;const rg=document.createRange();rg.selectNodeContents(q);for(const x of rg.getClientRects()){w=Math.max(w,x.right)}
           return {bottom:r.bottom,right:w}}""")
-        if (m['right']<=1015 and m['bottom']<=item.get('max_bottom',860)) or fs<=70: break
+        if (m['right']<=1015 and m['bottom']<=item.get('max_bottom',915)) or fs<=70: break
         fs-=2
     AUT=int(m['bottom'])+22
     pg.evaluate(f"()=>{{const a=document.getElementById('a'); if(a) a.style.top='{AUT}px'}}")
