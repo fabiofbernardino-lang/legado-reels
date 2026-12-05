@@ -20,6 +20,11 @@ Próxima cor do rodízio: oliva.
 - 2026-11-30 | 19:45 | 117 | (sem nome; popularmente atribuída a George Müller, não encontrada em fonte primária) | "A fé começa onde o poder do homem termina." | verde-musgo | muller1 | não | agendado | https://app.metricool.com/planner/calendar?blogId=7195121&openWithPostUuid=-7606327403139218501
 - 2026-12-02 | manual | 68 | A. W. Tozer | Deus não nos ouve porque a nossa oração é boa. Ele nos ouve porque Ele é bom. (The Knowledge of the Holy, cap. "The Goodness of God") | azul-petroleo | tozer | não | entregue ao dono
 - 2026-12-03 | manual | 26 | C. H. Spurgeon | O Deus que foi suficiente até agora merece a sua confiança até o fim. (Morning and Evening, 4 de março, manhã) | emblema carmim | spurgeon | não | entregue ao dono
-Próxima cor do rodízio (tema emblema): purpura.
 
 - 2026-12-04 | Hernandes Dias Lopes | FORA do banco viral (sem frase de HDL no banco) | "Deus nos escolheu não por causa dos nossos méritos, mas apesar dos nossos deméritos." | VERIFICADA (Efésios – Igreja, a noiva gloriosa de Cristo, Hagnos, p. 20) | com foto hdl1 (enviada e autorizada pelo usuário 04/12) | emblema esmeralda | Ef 1:4 ARC
+- 2026-12-04 | manual | 93 (versão original) | Tim Keller | Não há mal que o amor do Pai não possa perdoar e cobrir; não há pecado que seja páreo para a sua graça. (The Prodigal God, cap. 2, p. 24) | emblema purpura | keller | não | entregue
+- 2026-12-04 | manual | 96 (versão original) | D. L. Moody | Todo homem, no momento em que tira os olhos de Deus, fracassa. (The Overcoming Life) | emblema azul-real | moody2b | não | entregue
+- 2026-12-04 | manual | 69 (versão original BGEA) | Billy Graham | É preciso chegar ao fim de si mesmo para começar a viver. (Day by Day with Billy Graham, "The Sufficiency of Christ") | emblema carmim | graham3 | não | entregue
+- 2026-12-04 | manual | 41 | (sem nome; popularmente atribuída a Lutero, sem fonte primária) | "A paz, se possível. A verdade, a qualquer custo." | emblema esmeralda | lutero | não | entregue
+- 2026-12-04 | manual | 13 | (sem nome; popularmente atribuída a John Piper, redação não encontrada) | "Procure encontrar mais alegria em Deus do que em qualquer outra coisa no mundo." | emblema purpura | piper | não | entregue
+Próxima cor do rodízio (tema emblema): azul-real.
