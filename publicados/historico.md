@@ -20,4 +20,6 @@ Próxima cor do rodízio: oliva.
 - 2026-11-30 | 19:45 | 117 | (sem nome; popularmente atribuída a George Müller, não encontrada em fonte primária) | "A fé começa onde o poder do homem termina." | verde-musgo | muller1 | não | agendado | https://app.metricool.com/planner/calendar?blogId=7195121&openWithPostUuid=-7606327403139218501
 - 2026-12-02 | manual | 68 | A. W. Tozer | Deus não nos ouve porque a nossa oração é boa. Ele nos ouve porque Ele é bom. (The Knowledge of the Holy, cap. "The Goodness of God") | azul-petroleo | tozer | não | entregue ao dono
 - 2026-12-03 | manual | 26 | C. H. Spurgeon | O Deus que foi suficiente até agora merece a sua confiança até o fim. (Morning and Evening, 4 de março, manhã) | emblema carmim | spurgeon | não | entregue ao dono
-Próxima cor do rodízio (tema emblema): esmeralda.
+Próxima cor do rodízio (tema emblema): purpura.
+
+- 2026-12-04 | Hernandes Dias Lopes | FORA do banco viral (sem frase de HDL no banco) | "Deus nos escolheu não por causa dos nossos méritos, mas apesar dos nossos deméritos." | VERIFICADA (Efésios – Igreja, a noiva gloriosa de Cristo, Hagnos, p. 20) | layout sem_foto (autor vivo) | emblema esmeralda | Ef 1:4 ARC

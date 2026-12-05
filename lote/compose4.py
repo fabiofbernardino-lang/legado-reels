@@ -56,9 +56,9 @@ def fmt(line):
     return out
 def page(item,fs,body_bg=''):
     al=item.get('align','center')
-    css=CSS.replace('__TOP__',str(item.get('top',150))).replace('__AL__',al).replace('__FS__',str(fs))
+    css=CSS.replace('__TOP__',str(item.get('top',560 if item.get('sem_foto') else 150))).replace('__AL__',al).replace('__FS__',str(fs))
     q="<div id='q'>"+"<br>".join(fmt(l) for l in item['linhas'])+"</div>"
-    nm=item.get('nome',AU[item['foto']]['nome'])
+    nm=item.get('nome') or AU[item['foto']]['nome']
     if item.get('sem_autor'): a=''
     elif al=='left': a=f"<div id='a' class='l'>— {nm}</div>"
     else: a=f"<div id='a' class='c'><span class='ln'></span>{nm}<span class='ln r'></span></div>"
@@ -103,7 +103,7 @@ def herois_bg(pg,cx,apex):
     return np.array(Image.open(S+'lote/_h.png').convert('RGB')).astype(float)/255
 
 PALETAS={'azul-real':('#1C4A8C','#0B2350','#02081A'),'carmim':('#9E1B22','#4A0A10','#120205'),'esmeralda':('#0F6B4F','#063427','#010D09'),'purpura':('#5B2A86','#2A0F45','#0A0314'),'azul':('#173257','#0A1830','#02060D')}
-def emblema_bg(pg,cx,cy,sc=1.25,seed=5,paleta='azul-real'):
+def emblema_bg(pg,cx,cy,sc=1.25,seed=5,paleta='azul-real',op=.16):
     """Fundo 'Escudo da Fé': emblema dourado original (escudo da fé + espada do Espírito, Ef 6:16-17;
     Bíblia aberta, cruz e louros) brilhando atrás do herói, com raios de glória e partículas douradas."""
     import sys as _s; _s.path.insert(0,S+'emblema'); import emblema as E, random
@@ -122,7 +122,7 @@ def emblema_bg(pg,cx,cy,sc=1.25,seed=5,paleta='azul-real'):
 <g mask="url(#raymask)">{rays}</g>
 <rect width="1080" height="1920" fill="url(#glow)"/>
 <g transform="translate({cx},{cy}) scale({sc})" opacity=".12" filter="url(#bl)">{E.emblema()}</g>
-<g transform="translate({cx},{cy}) scale({sc})" opacity=".16">{E.emblema()}</g>
+<g transform="translate({cx},{cy}) scale({sc})" opacity="{op}">{E.emblema()}</g>
 <g filter="url(#soft)">{dots}</g>
 <rect width="1080" height="1920" filter="url(#grain)"/>
 </svg>"""
@@ -130,7 +130,7 @@ def emblema_bg(pg,cx,cy,sc=1.25,seed=5,paleta='azul-real'):
     pg.screenshot(path=S+'lote/_h.png',clip={'x':0,'y':0,'width':1080,'height':1920})
     return np.array(Image.open(S+'lote/_h.png').convert('RGB')).astype(float)/255
 def build(item,outdir,pg):
-    c=AU[item['foto']]; color=COL.get(item.get('cor'),COL['azul-noite'])
+    c=AU.get(item.get('foto'),{}); color=COL.get(item.get('cor'),COL['azul-noite'])
     fs=item.get('fs',96)
     # mede o bloco de texto e reduz a fonte se passar da largura ou de ~44% da altura
     while True:
@@ -138,11 +138,22 @@ def build(item,outdir,pg):
         m=pg.evaluate("""()=>{const q=document.getElementById('q');const r=q.getBoundingClientRect();
           let w=q.scrollWidth+70;const rg=document.createRange();rg.selectNodeContents(q);for(const x of rg.getClientRects()){w=Math.max(w,x.right)}
           return {bottom:r.bottom,right:w}}""")
-        if (m['right']<=1015 and m['bottom']<=item.get('max_bottom',915)) or fs<=70: break
+        if (m['right']<=1015 and m['bottom']<=item.get('max_bottom',1300 if item.get('sem_foto') else 915)) or fs<=70: break
         fs-=2
     AUT=int(m['bottom'])+22
     pg.evaluate(f"()=>{{const a=document.getElementById('a'); if(a) a.style.top='{AUT}px'}}")
     abot=AUT+62 if not item.get('sem_autor') else int(m['bottom'])
+    if item.get('sem_foto'):
+        # Reels sem retrato (ex.: autor vivo sem foto autorizada): frase no centro, emblema como marca-d'água atrás dela
+        dx=0; pw=W; Pm=np.zeros((H,W,3)); MA=np.zeros((H,W))
+        sc=item.get('emb_sc',1.0)
+        bg=emblema_bg(pg,W//2,int(item.get('emb_cy',1000)),sc,paleta=item.get('paleta','azul-real'),op=item.get('emb_op',.18))
+        bg=bg*(1-0.8*ss(1580,1920,yy))[...,None]
+        Image.fromarray((np.clip(bg,0,1)*255).astype('uint8')).save(S+'lote/_b.png')
+        b64=base64.b64encode(pathlib.Path(S+'lote/_b.png').read_bytes()).decode()
+        pg.set_content(page(item,fs,f"style='background:url(data:image/png;base64,{b64})'")); pg.wait_for_timeout(350)
+        pg.evaluate(f"()=>{{const a=document.getElementById('a'); if(a) a.style.top='{AUT}px'}}")
+        out=os.path.join(outdir,item['id']+'_capa.png'); pg.screenshot(path=out); return out,fs
     # foto
     src=Image.open(S+c['src']).convert('RGB'); mk=Image.open(S+c['mask']).convert('L')
     if item.get('pb'): src=src.convert('L').convert('RGB')
