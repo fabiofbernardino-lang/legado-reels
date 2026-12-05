@@ -28,3 +28,4 @@ Próxima cor do rodízio: oliva.
 - 2026-12-04 | manual | 41 | (sem nome; popularmente atribuída a Lutero, sem fonte primária) | "A paz, se possível. A verdade, a qualquer custo." | emblema esmeralda | lutero | não | entregue
 - 2026-12-04 | manual | 13 | (sem nome; popularmente atribuída a John Piper, redação não encontrada) | "Procure encontrar mais alegria em Deus do que em qualquer outra coisa no mundo." | emblema purpura | piper | não | entregue
 Próxima cor do rodízio (tema emblema): azul-real.
+- 2026-12-05 | manual | FORA do banco (série A história por trás da frase, piloto) | C. H. Spurgeon | Talvez nunca uma alma tenha chegado tão perto da fornalha da loucura e saído ilesa. (Autobiografia, cap. 50 – Surrey Gardens) | cenas animadas + emblema carmim | spurgeon | não | entregue

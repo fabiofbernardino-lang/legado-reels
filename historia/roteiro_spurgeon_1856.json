@@ -1,0 +1,83 @@
+{
+ "cenas": [
+  {
+   "img": "/tmp/hist/sp_bg_capa.png",
+   "dur": 4.6,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "cy": 0.3,
+   "texto": "Em {{1856,}} sete pessoas morreram durante um culto de {{Spurgeon.}}"
+  },
+  {
+   "img": "/tmp/hist/img/t7.jpg",
+   "dur": 5.6,
+   "texto": "Londres. Cerca de {{12_mil}} pessoas lotavam o salão. Outras {{10_mil}} ficaram do lado de fora.",
+   "brilho": 0.55
+  },
+  {
+   "img": "/tmp/hist/img/fumaca2.jpg",
+   "dur": 4.2,
+   "fx": "fogo",
+   "brilho": 0.8,
+   "texto": "No meio da oração, alguém gritou: {{FOGO!}}"
+  },
+  {
+   "img": "/tmp/hist/img/fumaca.jpg",
+   "dur": 5.0,
+   "brilho": 0.45,
+   "texto": "Não havia fogo. Mas o pânico {{matou 7 pessoas}} e feriu 28."
+  },
+  {
+   "img": "/tmp/hist/img/vela.jpg",
+   "dur": 5.2,
+   "brilho": 0.9,
+   "texto": "Spurgeon tinha {{22 anos.}} Foi levado para casa mais morto do que vivo."
+  },
+  {
+   "img": "/tmp/hist/img/livro.jpg",
+   "dur": 4.4,
+   "brilho": 0.7,
+   "texto": "Por dias, até ver a {{Bíblia}} o fazia chorar."
+  },
+  {
+   "img": "/tmp/hist/img/janela.jpg",
+   "dur": 5.4,
+   "brilho": 1.0,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "ref": "Filipenses 2:9",
+   "texto": "Até que um versículo o levantou: Deus o {{exaltou}} soberanamente."
+  },
+  {
+   "img": "/tmp/hist/sp_bg_capa.png",
+   "dur": 7.0,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.8,
+   "zoom": [
+    1.06,
+    1.0
+   ],
+   "cy": 0.3,
+   "pausa": 1.6,
+   "ref": "— C. H. Spurgeon",
+   "texto": "Talvez nunca uma alma tenha chegado tão perto da {{fornalha}} da loucura e saído {{ilesa.}}",
+   "unico": true
+  },
+  {
+   "img": "/tmp/hist/img/vela.jpg",
+   "dur": 4.6,
+   "brilho": 0.6,
+   "pausa": 1.2,
+   "texto": "Se Deus sustentou Spurgeon, pode {{sustentar você.}}",
+   "unico": true
+  }
+ ]
+}

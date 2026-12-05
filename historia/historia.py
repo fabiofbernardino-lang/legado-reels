@@ -1,0 +1,147 @@
+"""Reels 'A história por trás da frase' — cenas com zoom lento + legenda palavra por palavra.
+Uso: python3 historia.py roteiro.json saida.mp4
+roteiro.json: {"cenas":[{"img":"path","dur":5.0,"texto":"...","destaques":["palavra"],"pos":"meio|baixo","fx":"fogo|null","zoom":[1.0,1.08]}],
+               "fim":{...}}  (texto em {{ }} = palavra-chave dourada)
+"""
+import json, sys, subprocess, re, numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+W, H, FPS = 1080, 1920, 30
+RAIZ = '/home/claude/legado-reels/'
+F_REG = ImageFont.truetype(RAIZ + 'fonts/SourceSerif4-500.ttf', 78)
+F_BOLD = ImageFont.truetype(RAIZ + 'fonts/SourceSerif4-600.ttf', 78)
+F_SMALL = ImageFont.truetype(RAIZ + 'fonts/SourceSerif4-500.ttf', 30)
+F_REF = ImageFont.truetype(RAIZ + 'fonts/SourceSerif4-600.ttf', 46)
+BRANCO = (243, 238, 226); OURO = (233, 185, 76)
+
+
+def carrega(path, zoom_max):
+    im = Image.open(path).convert('RGB')
+    s = max(W / im.width, H / im.height) * zoom_max
+    return im.resize((int(im.width * s + 2), int(im.height * s + 2)), Image.LANCZOS)
+
+
+def kenburns(big, z, zmax, cx=.5, cy=.5):
+    # z de 1..zmax: recorte proporcional
+    cw, ch = W * zmax / z, H * zmax / z
+    x0 = (big.width - cw) * cx; y0 = (big.height - ch) * cy
+    return big.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.BILINEAR)
+
+
+def tokens(texto):
+    out = []
+    for w in texto.split():
+        gold = w.startswith('{{') or w.endswith('}}')
+        out.append((w.replace('{{', '').replace('}}', '').replace('_', ' '), gold))
+    return out
+
+
+def chunks(toks, maxw=900, unico=False):
+    """agrupa palavras em blocos de até 2 linhas (unico=True: um bloco só, várias linhas)"""
+    blocos, linhas, linha = [], [], []
+    if unico:
+        for t in toks:
+            if linha and F_BOLD.getlength(' '.join(w for w, _ in linha + [t])) > maxw:
+                linhas.append(linha); linha = []
+            linha.append(t)
+        return [linhas + [linha]]
+    def larg(ws): return F_BOLD.getlength(' '.join(w for w, _ in ws))
+    for t in toks:
+        if larg(linha + [t]) > maxw:
+            linhas.append(linha); linha = [t]
+            if len(linhas) == 2:
+                blocos.append(linhas); linhas = []
+        else:
+            linha.append(t)
+        if t[0].endswith(('.', '!', '?', ':')) and (linhas or linha):
+            linhas.append(linha); linha = []
+            blocos.append(linhas); linhas = []
+    if linha: linhas.append(linha)
+    if linhas: blocos.append(linhas)
+    return [b for b in blocos if any(b)]
+
+
+def desenha_bloco(img, bloco, ativo_idx, y_centro):
+    d = ImageDraw.Draw(img)
+    lh = 98
+    n = len(bloco)
+    y = y_centro - n * lh / 2
+    k = 0
+    # sombra/faixa
+    for li, linha in enumerate(bloco):
+        txt = ' '.join(w for w, _ in linha)
+        lw = F_BOLD.getlength(txt)
+        x = (W - lw) / 2
+        for w, gold in linha:
+            f = F_BOLD
+            if k > ativo_idx:
+                d.text((x, y), w, font=f, fill=(95, 90, 82)); x += f.getlength(w + ' '); k += 1; continue
+            cor = OURO if (gold or k == ativo_idx) else BRANCO
+            if k == ativo_idx:
+                ww = f.getlength(w)
+                d.rounded_rectangle((x - 10, y + 6, x + ww + 10, y + lh - 2), 12, outline=OURO, width=3)
+            d.text((x + 3, y + 5), w, font=f, fill=(0, 0, 0))
+            d.text((x, y), w, font=f, fill=cor)
+            x += f.getlength(w + ' ')
+            k += 1
+        y += lh
+
+
+def escurecer(arr, y0, y1, forca=.65):
+    yy = np.arange(H)[:, None]
+    m = np.clip(1 - np.abs((yy - (y0 + y1) / 2) / ((y1 - y0) / 2)), 0, 1) ** .6 * forca
+    return arr * (1 - m[..., None])
+
+
+def main(rot_path, out):
+    rot = json.load(open(rot_path))
+    ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                           '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
+    for cena in rot['cenas']:
+        dur = cena['dur']; nf = int(dur * FPS)
+        zmin, zmax = cena.get('zoom', [1.0, 1.08])
+        big = carrega(cena['img'], zmax)
+        toks = tokens(cena['texto'])
+        blocos = chunks(toks, unico=cena.get('unico', False))
+        nw = len(toks)
+        t_fala = dur - cena.get('pausa', .6)
+        por_palavra = t_fala / max(nw, 1)
+        ypos = {'meio': 960, 'baixo': 1430, 'alto': 520}[cena.get('pos', 'meio')]
+        # índice global -> (bloco, idx local)
+        mapa = []
+        for bi, b in enumerate(blocos):
+            n = sum(len(l) for l in b)
+            for j in range(n): mapa.append((bi, j))
+        for f in range(nf):
+            t = f / FPS
+            z = zmin + (zmax - zmin) * (f / nf)
+            fr = kenburns(big, z, zmax, cena.get('cx', .5), cena.get('cy', .5))
+            arr = np.asarray(fr).astype(np.float32)
+            arr *= cena.get('brilho', .62)
+            arr = escurecer(arr, ypos - 300, ypos + 300, .55)
+            fx = cena.get('fx')
+            if fx == 'fogo':
+                pulse = max(0, np.sin(t * 9)) * .55
+                arr[..., 0] = arr[..., 0] * (1 + pulse) + 60 * pulse
+                arr[..., 1] *= (1 - .3 * pulse); arr[..., 2] *= (1 - .45 * pulse)
+            if t < .3:  # fade de entrada
+                arr *= t / .3
+            img = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
+            if fx == 'fogo' and t < 1.2:
+                img = img.transform(img.size, Image.AFFINE, (1, 0, np.sin(t * 60) * 10, 0, 1, np.cos(t * 50) * 8))
+            gi = min(int(t / por_palavra), nw - 1) if t < t_fala + por_palavra else nw - 1
+            bi, j = mapa[gi]
+            desenha_bloco(img, blocos[bi], j, ypos)
+            if cena.get('rodape', True):
+                d = ImageDraw.Draw(img)
+                txt = 'LEGADO DA FÉ'
+                d.text(((W - F_SMALL.getlength(txt) * 1.0) / 2, 1820), txt, font=F_SMALL, fill=(236, 224, 196))
+            if cena.get('ref'):
+                d = ImageDraw.Draw(img)
+                nl = len(blocos[bi]); d.text(((W - F_REF.getlength(cena['ref'])) / 2, ypos + nl * 49 + 40), cena['ref'], font=F_REF, fill=OURO)
+            ff.stdin.write(img.tobytes())
+    ff.stdin.close(); ff.wait()
+
+
+if __name__ == '__main__':
+    main(sys.argv[1], sys.argv[2])
