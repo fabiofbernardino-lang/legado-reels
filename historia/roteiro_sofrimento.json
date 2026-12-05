@@ -1,0 +1,104 @@
+{
+ "cenas": [
+  {
+   "img": "/tmp/hist/img/janela.jpg",
+   "brilho": 1.0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "texto": "Você já pensou que a {{dor}} pode ensinar algo que o pecado nunca ensinaria?",
+   "dur": 5.06,
+   "fala_ini": 0.0,
+   "fala_dur": 4.607,
+   "pausa": 0.31
+  },
+  {
+   "img": "/tmp/hist/sp_az_capa.png",
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "cy": 0.3,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "texto": "Charles {{Spurgeon}} escreveu:",
+   "dur": 1.94,
+   "fala_ini": 0.31,
+   "fala_dur": 1.339,
+   "pausa": 0.25
+  },
+  {
+   "img": "/tmp/hist/sp_az_capa.png",
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.8,
+   "cy": 0.3,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "unico": true,
+   "ref": "— C. H. Spurgeon",
+   "texto": "Melhor ser ensinado pelo {{sofrimento}} do que ser ensinado pelo {{pecado.}}",
+   "dur": 4.6,
+   "fala_ini": 0.26,
+   "fala_dur": 3.996,
+   "pausa": 0.22
+  },
+  {
+   "img": "/tmp/hist/img/livro.jpg",
+   "brilho": 0.7,
+   "texto": "A frase aparece no sermão {{Hezekiah}} {{and_the_Ambassadors,}} publicado no Metropolitan Tabernacle Pulpit, volume 12, sermão {{704.}}",
+   "dur": 9.15,
+   "fala_ini": 0.33,
+   "fala_dur": 8.255,
+   "pausa": 0.31
+  },
+  {
+   "img": "/tmp/hist/img/catedral.jpg",
+   "brilho": 0.55,
+   "texto": "No contexto, Spurgeon não está dizendo que o sofrimento é bom em si mesmo. Ele está mostrando que as provações podem {{revelar}} o nosso coração e nos conduzir de volta à {{graça,}}",
+   "dur": 10.95,
+   "fala_ini": 0.36,
+   "fala_dur": 10.107,
+   "pausa": 0.17
+  },
+  {
+   "img": "/tmp/hist/img/fumaca2.jpg",
+   "brilho": 0.8,
+   "texto": "enquanto o pecado promete {{liberdade,}} mas cobra um {{preço}} muito maior.",
+   "dur": 4.5,
+   "fala_ini": 0.23,
+   "fala_dur": 3.802,
+   "pausa": 0.35
+  },
+  {
+   "img": "/tmp/hist/img/vela.jpg",
+   "brilho": 0.85,
+   "texto": "A dor não precisa ser negada, mas pode ser atravessada com {{fé,}} arrependimento e {{esperança}} {{em}} {{Cristo.}}",
+   "dur": 7.5,
+   "fala_ini": 0.36,
+   "fala_dur": 6.577,
+   "pausa": 0.36
+  },
+  {
+   "img": "/tmp/hist/sp_az_capa.png",
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.8,
+   "cy": 0.3,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "unico": true,
+   "texto": "Salve este vídeo para lembrar: nem toda lição precisa vir da {{queda.}}",
+   "dur": 4.42,
+   "fala_ini": 0.37,
+   "fala_dur": 3.589,
+   "pausa": 0.35
+  }
+ ]
+}

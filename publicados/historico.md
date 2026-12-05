@@ -29,3 +29,5 @@ Próxima cor do rodízio: oliva.
 - 2026-12-04 | manual | 13 | (sem nome; popularmente atribuída a John Piper, redação não encontrada) | "Procure encontrar mais alegria em Deus do que em qualquer outra coisa no mundo." | emblema purpura | piper | não | entregue
 Próxima cor do rodízio (tema emblema): azul-real.
 - 2026-12-05 | manual | FORA do banco (série A história por trás da frase, piloto) | C. H. Spurgeon | Talvez nunca uma alma tenha chegado tão perto da fornalha da loucura e saído ilesa. (Autobiografia, cap. 50 – Surrey Gardens) | cenas animadas + emblema carmim | spurgeon | não | entregue
+- 2026-12-05 | manual | FORA do banco (narração original enviada pelo usuário) | C. H. Spurgeon | Melhor ser ensinado pelo sofrimento do que ser ensinado pelo pecado. (Sermão 704, Hezekiah and the Ambassadors, MTP vol. 12) | cenas animadas + emblema azul-real | spurgeon | não | entregue
+Próxima cor do rodízio (tema emblema): carmim.
