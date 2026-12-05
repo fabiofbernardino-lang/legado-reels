@@ -1,0 +1,118 @@
+{
+ "cenas": [
+  {
+   "img": "/tmp/hist/sp_bg_capa.png",
+   "dur": 6.27,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "cy": 0.3,
+   "texto": "Em {{1856,}} sete pessoas morreram durante um culto de {{Spurgeon.}}",
+   "fala_dur": 5.25,
+   "fala_ini": 0.25,
+   "pausa": 0.6,
+   "fala": "Em mil oitocentos e cinquenta e seis, sete pessoas morreram durante um culto de Spârgen."
+  },
+  {
+   "img": "/tmp/hist/img/t7.jpg",
+   "dur": 6.37,
+   "texto": "Londres. Cerca de {{12_mil}} pessoas lotavam o salão. Outras {{10_mil}} ficaram do lado de fora.",
+   "brilho": 0.55,
+   "fala_dur": 5.35,
+   "fala_ini": 0.25,
+   "pausa": 0.6,
+   "fala": "Londres. Cerca de doze mil pessoas lotavam o salão. Outras dez mil ficaram do lado de fora."
+  },
+  {
+   "img": "/tmp/hist/img/fumaca2.jpg",
+   "dur": 3.29,
+   "fx": "fogo",
+   "brilho": 0.8,
+   "texto": "No meio da oração, alguém gritou: {{FOGO!}}",
+   "fala_dur": 2.27,
+   "fala_ini": 0.25,
+   "pausa": 0.7,
+   "fala": "No meio da oração, alguém gritou: Fogo!"
+  },
+  {
+   "img": "/tmp/hist/img/fumaca.jpg",
+   "dur": 5.11,
+   "brilho": 0.45,
+   "texto": "Não havia fogo. Mas o pânico {{matou 7 pessoas}} e feriu 28.",
+   "fala_dur": 4.14,
+   "fala_ini": 0.25,
+   "pausa": 0.6,
+   "fala": "Não havia fogo. Mas o pânico matou sete pessoas, e feriu vinte e oito."
+  },
+  {
+   "img": "/tmp/hist/img/vela.jpg",
+   "dur": 5.66,
+   "brilho": 0.9,
+   "texto": "Spurgeon tinha {{22 anos.}} Foi levado para casa mais morto do que vivo.",
+   "fala_dur": 4.67,
+   "fala_ini": 0.25,
+   "pausa": 0.6,
+   "fala": "Spârgen tinha vinte e dois anos. Foi levado para casa mais morto do que vivo."
+  },
+  {
+   "img": "/tmp/hist/img/livro.jpg",
+   "dur": 3.36,
+   "brilho": 0.7,
+   "texto": "Por dias, até ver a {{Bíblia}} o fazia chorar.",
+   "fala_dur": 2.44,
+   "fala_ini": 0.25,
+   "pausa": 0.6,
+   "fala": "Por dias, até ver a Bíblia o fazia chorar."
+  },
+  {
+   "img": "/tmp/hist/img/janela.jpg",
+   "dur": 6.36,
+   "brilho": 1.0,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "ref": "Filipenses 2:9",
+   "texto": "Até que um versículo o levantou: Deus o {{exaltou}} soberanamente.",
+   "fala_dur": 3.19,
+   "fala_ini": 0.25,
+   "pausa": 0.8,
+   "fala": "Até que um versículo o levantou: Deus o exaltou soberanamente. Filipenses, dois, nove.",
+   "fala_frac": 0.62
+  },
+  {
+   "img": "/tmp/hist/sp_bg_capa.png",
+   "dur": 6.98,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.8,
+   "zoom": [
+    1.06,
+    1.0
+   ],
+   "cy": 0.3,
+   "pausa": 1.8,
+   "ref": "— C. H. Spurgeon",
+   "texto": "Talvez nunca uma alma tenha chegado tão perto da {{fornalha}} da loucura e saído {{ilesa.}}",
+   "unico": true,
+   "fala_dur": 4.78,
+   "fala_ini": 0.25,
+   "fala": "Talvez nunca uma alma tenha chegado tão perto da fornalha da loucura, e saído ilesa."
+  },
+  {
+   "img": "/tmp/hist/img/vela.jpg",
+   "dur": 4.74,
+   "brilho": 0.6,
+   "pausa": 1.4,
+   "texto": "Se Deus sustentou Spurgeon, pode {{sustentar você.}}",
+   "unico": true,
+   "fala_dur": 3.0,
+   "fala_ini": 0.25,
+   "fala": "Se Deus sustentou Spârgen, pode sustentar você."
+  }
+ ]
+}

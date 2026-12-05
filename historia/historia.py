@@ -106,6 +106,13 @@ def main(rot_path, out):
         nw = len(toks)
         t_fala = dur - cena.get('pausa', .6)
         por_palavra = t_fala / max(nw, 1)
+        # sincronia com narração: tempo de cada palavra proporcional ao tamanho
+        if cena.get('fala_dur'):
+            ini = cena.get('fala_ini', .2); fd = cena['fala_dur']
+            pes = np.array([len(w) + 2 for w, _ in toks], float); cum = np.concatenate([[0], np.cumsum(pes)]) / pes.sum()
+            starts = ini + cum[:-1] * fd
+        else:
+            starts = np.arange(nw) * por_palavra
         ypos = {'meio': 960, 'baixo': 1430, 'alto': 520}[cena.get('pos', 'meio')]
         # índice global -> (bloco, idx local)
         mapa = []
@@ -129,7 +136,7 @@ def main(rot_path, out):
             img = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
             if fx == 'fogo' and t < 1.2:
                 img = img.transform(img.size, Image.AFFINE, (1, 0, np.sin(t * 60) * 10, 0, 1, np.cos(t * 50) * 8))
-            gi = min(int(t / por_palavra), nw - 1) if t < t_fala + por_palavra else nw - 1
+            gi = max(0, int(np.searchsorted(starts, t, side='right')) - 1)
             bi, j = mapa[gi]
             desenha_bloco(img, blocos[bi], j, ypos)
             if cena.get('rodape', True):
