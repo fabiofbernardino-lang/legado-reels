@@ -97,10 +97,23 @@ def main(rot_path, out):
     rot = json.load(open(rot_path))
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
+    ultimo = None
+    yy, xx = np.mgrid[0:H, 0:W]
+    vin = 1 - 0.45 * np.clip(((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H / 2) / (H * 0.75)) ** 2, 0, 1)
+    vin = vin[..., None].astype(np.float32)
+    t_acum = 0.0
     for cena in rot['cenas']:
-        dur = cena['dur']; nf = int(dur * FPS)
+        dur = cena['dur']; nf = int(round((t_acum + dur) * FPS)) - int(round(t_acum * FPS)); t_acum += dur
         zmin, zmax = cena.get('zoom', [1.0, 1.08])
-        big = carrega(cena['img'], zmax)
+        vproc = None
+        if cena.get('video'):
+            zv = cena.get('vzoom', 1.0)
+            vf = f"scale={int(W*zv)}:{int(H*zv)}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}"
+            vproc = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-ss', str(cena.get('ini', 0)), '-i', cena['video'],
+                                      '-vf', vf, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
+            big = None; vlast = None
+        else:
+            big = carrega(cena['img'], zmax)
         toks = tokens(cena['texto'])
         blocos = chunks(toks, unico=cena.get('unico', False))
         nw = len(toks)
@@ -122,8 +135,19 @@ def main(rot_path, out):
         for f in range(nf):
             t = f / FPS
             z = zmin + (zmax - zmin) * (f / nf)
-            fr = kenburns(big, z, zmax, cena.get('cx', .5), cena.get('cy', .5))
-            arr = np.asarray(fr).astype(np.float32)
+            if vproc is not None:
+                buf = vproc.stdout.read(W * H * 3)
+                if len(buf) == W * H * 3:
+                    vlast = np.frombuffer(buf, np.uint8).reshape(H, W, 3)
+                arr = vlast.astype(np.float32)
+            else:
+                fr = kenburns(big, z, zmax, cena.get('cx', .5), cena.get('cy', .5))
+                arr = np.asarray(fr).astype(np.float32)
+            if cena.get('grade'):
+                arr = arr * vin
+                lum = arr.mean(axis=2, keepdims=True)
+                arr = lum + (arr - lum) * 0.85
+                arr[..., 0] *= 1.04; arr[..., 2] *= 0.94
             arr *= cena.get('brilho', .62)
             arr = escurecer(arr, ypos - 300, ypos + 300, .55)
             fx = cena.get('fx')
@@ -131,8 +155,11 @@ def main(rot_path, out):
                 pulse = max(0, np.sin(t * 9)) * .55
                 arr[..., 0] = arr[..., 0] * (1 + pulse) + 60 * pulse
                 arr[..., 1] *= (1 - .3 * pulse); arr[..., 2] *= (1 - .45 * pulse)
-            if t < .3:  # fade de entrada
+            if t < .4 and ultimo is not None and rot.get('crossfade'):
+                a = t / .4; arr = arr * a + ultimo * (1 - a)
+            elif t < .3 and not rot.get('crossfade'):  # fade de entrada
                 arr *= t / .3
+            base_sem_texto = arr
             img = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
             if fx == 'fogo' and t < 1.2:
                 img = img.transform(img.size, Image.AFFINE, (1, 0, np.sin(t * 60) * 10, 0, 1, np.cos(t * 50) * 8))
@@ -147,6 +174,9 @@ def main(rot_path, out):
                 d = ImageDraw.Draw(img)
                 nl = len(blocos[bi]); d.text(((W - F_REF.getlength(cena['ref'])) / 2, ypos + nl * 49 + 40), cena['ref'], font=F_REF, fill=OURO)
             ff.stdin.write(img.tobytes())
+        ultimo = base_sem_texto
+        if vproc is not None:
+            vproc.kill()
     ff.stdin.close(); ff.wait()
 
 
