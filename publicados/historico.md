@@ -22,4 +22,4 @@ Próxima cor do rodízio: oliva.
 - 2026-12-03 | manual | 26 | C. H. Spurgeon | O Deus que foi suficiente até agora merece a sua confiança até o fim. (Morning and Evening, 4 de março, manhã) | emblema carmim | spurgeon | não | entregue ao dono
 Próxima cor do rodízio (tema emblema): purpura.
 
-- 2026-12-04 | Hernandes Dias Lopes | FORA do banco viral (sem frase de HDL no banco) | "Deus nos escolheu não por causa dos nossos méritos, mas apesar dos nossos deméritos." | VERIFICADA (Efésios – Igreja, a noiva gloriosa de Cristo, Hagnos, p. 20) | layout sem_foto (autor vivo) | emblema esmeralda | Ef 1:4 ARC
+- 2026-12-04 | Hernandes Dias Lopes | FORA do banco viral (sem frase de HDL no banco) | "Deus nos escolheu não por causa dos nossos méritos, mas apesar dos nossos deméritos." | VERIFICADA (Efésios – Igreja, a noiva gloriosa de Cristo, Hagnos, p. 20) | com foto hdl1 (enviada e autorizada pelo usuário 04/12) | emblema esmeralda | Ef 1:4 ARC

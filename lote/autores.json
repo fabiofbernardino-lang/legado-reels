@@ -325,5 +325,17 @@
   "m2_dx": 0,
   "m2_gap": 85,
   "m2_head_y": 55
+ },
+ "hdl1": {
+  "nome": "Hernandes Dias Lopes",
+  "src": "hdl/src_hd.png",
+  "mask": "hdl/mask_hd.png",
+  "pw": 1080,
+  "ph": 1080,
+  "top": 700,
+  "dx": 0,
+  "ref": 740,
+  "m2_head_y": 83,
+  "obs": "Foto enviada e autorizada pelo usuário em 04/12/2026 (autor vivo); src_hd ampliada 2x EDSR a partir de 553 px; recorte u2net_human_seg"
  }
 }
