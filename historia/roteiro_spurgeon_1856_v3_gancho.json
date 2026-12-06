@@ -1,0 +1,136 @@
+{
+ "crossfade": true,
+ "cenas": [
+  {
+   "video": "/tmp/s08/clips/2.mp4",
+   "ini": 0.5,
+   "grade": true,
+   "brilho": 0.85,
+   "fx": "fogo",
+   "texto": "Alguém gritou {{fogo}} no meio do culto. Sete pessoas {{morreram.}}",
+   "dur": 4.25,
+   "fala_ini": 0.14,
+   "fala_dur": 3.96,
+   "pausa": 0.15
+  },
+  {
+   "video": "/tmp/s08/clips/3.mp4",
+   "ini": 0.5,
+   "grade": true,
+   "brilho": 0.6,
+   "texto": "E o pregador, de {{22_anos,}} quase {{enlouqueceu.}}",
+   "dur": 3.8,
+   "fala_ini": 0.14,
+   "fala_dur": 3.51,
+   "pausa": 0.15
+  },
+  {
+   "img": "/tmp/hist/sp_bg_capa.png",
+   "pos": "baixo",
+   "rodape": false,
+   "cy": 0.3,
+   "brilho": 0.85,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "texto": "Londres, {{1856.}} {{12_mil}} pessoas lotavam o salão para ouvir Charles {{Spurgeon.}}",
+   "dur": 7.55,
+   "fala_ini": 0.13,
+   "fala_dur": 7.29,
+   "pausa": 0.13
+  },
+  {
+   "video": "/tmp/s08/clips/1.mp4",
+   "ini": 0.5,
+   "grade": true,
+   "brilho": 0.7,
+   "texto": "Foi levado para casa mais {{morto}} do que vivo.",
+   "dur": 3.05,
+   "fala_ini": 0.17,
+   "fala_dur": 2.73,
+   "pausa": 0.15
+  },
+  {
+   "video": "/tmp/s08/clips/4.mp4",
+   "ini": 0.5,
+   "grade": true,
+   "brilho": 0.85,
+   "texto": "Talvez você conheça essa {{dor:}} uma noite que não passa, uma culpa, uma perda.",
+   "dur": 5.4,
+   "fala_ini": 0.15,
+   "fala_dur": 5.07,
+   "pausa": 0.18
+  },
+  {
+   "video": "/tmp/s08/clips/5.mp4",
+   "ini": 0.5,
+   "grade": true,
+   "brilho": 0.62,
+   "ref": "Filipenses 2:9",
+   "texto": "O que o levantou foi um versículo: Deus {{exaltou}} Jesus acima de todo nome.",
+   "dur": 5.1,
+   "fala_ini": 0.15,
+   "fala_dur": 4.76,
+   "pausa": 0.19
+  },
+  {
+   "video": "/tmp/s08/clips/6.mp4",
+   "ini": 0.5,
+   "grade": true,
+   "brilho": 0.9,
+   "unico": true,
+   "texto": "Se Cristo {{reina,}} a tragédia não tem a {{última_palavra.}}",
+   "dur": 3.6,
+   "fala_ini": 0.19,
+   "fala_dur": 3.27,
+   "pausa": 0.14
+  },
+  {
+   "img": "/tmp/hist/sp_bg_capa.png",
+   "pos": "baixo",
+   "rodape": false,
+   "cy": 0.3,
+   "brilho": 0.8,
+   "zoom": [
+    1.05,
+    1.0
+   ],
+   "unico": true,
+   "ref": "— C. H. Spurgeon",
+   "texto": "Talvez nunca uma alma tenha chegado tão perto da {{fornalha}} da loucura e saído {{ilesa.}}",
+   "dur": 5.55,
+   "fala_ini": 0.18,
+   "fala_dur": 5.21,
+   "pausa": 0.16
+  },
+  {
+   "video": "/tmp/s08/clips/6.mp4",
+   "ini": 5.0,
+   "grade": true,
+   "brilho": 0.7,
+   "unico": true,
+   "texto": "{{Envie}} para alguém que está atravessando uma {{noite_escura.}}",
+   "dur": 4.1,
+   "fala_ini": 0.13,
+   "fala_dur": 3.34,
+   "pausa": 0.63
+  },
+  {
+   "img": "/tmp/cv/fim_emb_capa.png",
+   "brilho": 1.0,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "unico": true,
+   "rodape": false,
+   "ref": "@legadoheroisdafe",
+   "texto": "{{Siga}} para mais histórias dos {{Heróis}} {{da}} {{Fé}}",
+   "dur": 2.6,
+   "fala_ini": 0.15,
+   "fala_dur": 1.2,
+   "pausa": 1.25
+  }
+ ]
+}
