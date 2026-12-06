@@ -14,10 +14,10 @@
    "texto": "Em {{1856,}} sete pessoas morreram durante um culto de {{Spurgeon.}}",
    "pad": 0.4,
    "fala": "Em mil oitocentos e cinquenta e seis, sete pessoas morreram durante um culto de Spârgen.",
-   "dur": 5.8,
-   "fala_dur": 5.19,
-   "fala_ini": 0.25,
-   "pausa": 0.36
+   "dur": 6.0,
+   "fala_dur": 5.7,
+   "fala_ini": 0.17,
+   "pausa": 0.13
   },
   {
    "video": "/tmp/s08/clips/1.mp4",
@@ -27,10 +27,10 @@
    "pad": 0.4,
    "texto": "Londres. {{12_mil}} pessoas lotavam o salão. Outras {{10_mil}} ficaram do lado de fora.",
    "fala": "Londres. Doze mil pessoas lotavam o salão. Outras dez mil ficaram do lado de fora.",
-   "dur": 6.6,
-   "fala_dur": 6.07,
-   "fala_ini": 0.35,
-   "pausa": 0.18
+   "dur": 6.3,
+   "fala_dur": 6.1,
+   "fala_ini": 0.05,
+   "pausa": 0.15
   },
   {
    "video": "/tmp/s08/clips/2.mp4",
@@ -41,10 +41,10 @@
    "pad": 0.5,
    "texto": "No meio da oração, alguém gritou: {{FOGO!}}",
    "fala": "No meio da oração, alguém gritou: Fogo!",
-   "dur": 3.4,
-   "fala_dur": 3.0,
-   "fala_ini": 0.19,
-   "pausa": 0.21
+   "dur": 3.0,
+   "fala_dur": 2.64,
+   "fala_ini": 0.2,
+   "pausa": 0.16
   },
   {
    "video": "/tmp/s08/clips/3.mp4",
@@ -54,10 +54,10 @@
    "pad": 0.4,
    "texto": "Não havia fogo. Mas o pânico {{matou_7_pessoas}} e feriu 28.",
    "fala": "Não havia fogo. Mas o pânico matou sete pessoas, e feriu vinte e oito.",
-   "dur": 5.42,
-   "fala_dur": 4.88,
-   "fala_ini": 0.18,
-   "pausa": 0.36
+   "dur": 5.35,
+   "fala_dur": 5.03,
+   "fala_ini": 0.16,
+   "pausa": 0.16
   },
   {
    "video": "/tmp/s08/clips/4.mp4",
@@ -67,10 +67,10 @@
    "pad": 0.4,
    "texto": "Spurgeon tinha {{22_anos.}} Foi levado para casa mais morto do que vivo.",
    "fala": "Spârgen tinha vinte e dois anos. Foi levado para casa mais morto do que vivo.",
-   "dur": 5.81,
-   "fala_dur": 5.25,
-   "fala_ini": 0.37,
-   "pausa": 0.19
+   "dur": 5.65,
+   "fala_dur": 5.34,
+   "fala_ini": 0.14,
+   "pausa": 0.17
   },
   {
    "video": "/tmp/s08/clips/5.mp4",
@@ -81,10 +81,10 @@
    "ref": "Filipenses 2:9",
    "texto": "Até que um versículo o levantou: Deus o {{exaltou}} soberanamente.",
    "fala": "Até que um versículo o levantou: Deus o exaltou soberanamente.",
-   "dur": 4.47,
-   "fala_dur": 4.07,
-   "fala_ini": 0.19,
-   "pausa": 0.21
+   "dur": 4.2,
+   "fala_dur": 3.89,
+   "fala_ini": 0.12,
+   "pausa": 0.19
   },
   {
    "img": "/tmp/hist/sp_bg_capa.png",
@@ -101,10 +101,10 @@
    "ref": "— C. H. Spurgeon",
    "texto": "Talvez nunca uma alma tenha chegado tão perto da {{fornalha}} da loucura e saído {{ilesa.}}",
    "fala": "Talvez nunca uma alma tenha chegado tão perto da fornalha da loucura, e saído ilesa.",
-   "dur": 5.57,
-   "fala_dur": 4.99,
-   "fala_ini": 0.21,
-   "pausa": 0.37
+   "dur": 5.55,
+   "fala_dur": 5.2,
+   "fala_ini": 0.18,
+   "pausa": 0.17
   },
   {
    "video": "/tmp/s08/clips/6.mp4",
@@ -115,10 +115,10 @@
    "pad": 0.6,
    "texto": "Se Deus sustentou Spurgeon, pode {{sustentar_você.}}",
    "fala": "Se Deus sustentou Spârgen, pode sustentar você.",
-   "dur": 3.66,
-   "fala_dur": 3.11,
-   "fala_ini": 0.36,
-   "pausa": 0.19
+   "dur": 3.45,
+   "fala_dur": 3.16,
+   "fala_ini": 0.15,
+   "pausa": 0.14
   },
   {
    "video": "/tmp/s08/clips/6.mp4",
@@ -129,10 +129,10 @@
    "pad": 0.8,
    "texto": "{{Envie}} para alguém que precisa ouvir isso {{hoje.}}",
    "fala": "Envie para alguém que precisa ouvir isso hoje.",
-   "dur": 3.52,
-   "fala_dur": 2.57,
-   "fala_ini": 0.18,
-   "pausa": 0.77
+   "dur": 3.5,
+   "fala_dur": 2.69,
+   "fala_ini": 0.15,
+   "pausa": 0.66
   },
   {
    "img": "/tmp/cv/fim_emb_capa.png",
