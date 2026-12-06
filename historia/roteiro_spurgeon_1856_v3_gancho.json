@@ -8,10 +8,22 @@
    "brilho": 0.85,
    "fx": "fogo",
    "texto": "Alguém gritou {{fogo}} no meio do culto. Sete pessoas {{morreram.}}",
-   "dur": 4.25,
-   "fala_ini": 0.14,
-   "fala_dur": 3.96,
-   "pausa": 0.15
+   "dur": 4.5,
+   "fala_ini": 0.27,
+   "fala_dur": 4.0,
+   "pausa": 0.23,
+   "tempos": [
+    0.27,
+    0.619,
+    0.968,
+    1.317,
+    1.492,
+    1.666,
+    1.841,
+    3.02,
+    3.377,
+    3.734
+   ]
   },
   {
    "video": "/tmp/s08/clips/3.mp4",
@@ -19,10 +31,19 @@
    "grade": true,
    "brilho": 0.6,
    "texto": "E o pregador, de {{22_anos,}} quase {{enlouqueceu.}}",
-   "dur": 3.8,
-   "fala_ini": 0.14,
-   "fala_dur": 3.51,
-   "pausa": 0.15
+   "dur": 3.65,
+   "fala_ini": 0.22,
+   "fala_dur": 2.97,
+   "pausa": 0.46,
+   "tempos": [
+    0.21,
+    0.428,
+    0.645,
+    1.298,
+    1.515,
+    2.39,
+    2.657
+   ]
   },
   {
    "img": "/tmp/hist/sp_bg_capa.png",
@@ -35,10 +56,23 @@
     1.05
    ],
    "texto": "Londres, {{1856.}} {{12_mil}} pessoas lotavam o salão para ouvir Charles {{Spurgeon.}}",
-   "dur": 7.55,
-   "fala_ini": 0.13,
-   "fala_dur": 7.29,
-   "pausa": 0.13
+   "dur": 7.75,
+   "fala_ini": 0.44,
+   "fala_dur": 6.86,
+   "pausa": 0.45,
+   "tempos": [
+    0.43,
+    1.51,
+    3.89,
+    4.427,
+    4.785,
+    5.322,
+    5.501,
+    5.858,
+    6.216,
+    6.574,
+    6.932
+   ]
   },
   {
    "video": "/tmp/s08/clips/1.mp4",
@@ -46,10 +80,21 @@
    "grade": true,
    "brilho": 0.7,
    "texto": "Foi levado para casa mais {{morto}} do que vivo.",
-   "dur": 3.05,
-   "fala_ini": 0.17,
-   "fala_dur": 2.73,
-   "pausa": 0.15
+   "dur": 2.9,
+   "fala_ini": 0.49,
+   "fala_dur": 1.85,
+   "pausa": 0.56,
+   "tempos": [
+    0.49,
+    0.613,
+    0.981,
+    1.226,
+    1.471,
+    1.594,
+    1.839,
+    1.962,
+    2.085
+   ]
   },
   {
    "video": "/tmp/s08/clips/4.mp4",
@@ -57,10 +102,26 @@
    "grade": true,
    "brilho": 0.85,
    "texto": "Talvez você conheça essa {{dor:}} uma noite que não passa, uma culpa, uma perda.",
-   "dur": 5.4,
-   "fala_ini": 0.15,
-   "fala_dur": 5.07,
-   "pausa": 0.18
+   "dur": 6.3,
+   "fala_ini": 0.63,
+   "fala_dur": 5.09,
+   "pausa": 0.58,
+   "tempos": [
+    0.63,
+    0.872,
+    1.114,
+    1.477,
+    1.719,
+    2.61,
+    2.96,
+    3.31,
+    3.485,
+    3.66,
+    4.23,
+    4.595,
+    5.18,
+    5.45
+   ]
   },
   {
    "video": "/tmp/s08/clips/5.mp4",
@@ -69,10 +130,26 @@
    "brilho": 0.62,
    "ref": "Filipenses 2:9",
    "texto": "O que o levantou foi um versículo: Deus {{exaltou}} Jesus acima de todo nome.",
-   "dur": 5.1,
-   "fala_ini": 0.15,
-   "fala_dur": 4.76,
-   "pausa": 0.19
+   "dur": 6.8,
+   "fala_ini": 0.59,
+   "fala_dur": 5.8,
+   "pausa": 0.41,
+   "tempos": [
+    0.59,
+    0.732,
+    0.873,
+    1.015,
+    1.44,
+    1.582,
+    1.723,
+    3.12,
+    3.432,
+    4.367,
+    5.18,
+    5.634,
+    5.785,
+    6.087
+   ]
   },
   {
    "video": "/tmp/s08/clips/6.mp4",
@@ -81,10 +158,21 @@
    "brilho": 0.9,
    "unico": true,
    "texto": "Se Cristo {{reina,}} a tragédia não tem a {{última_palavra.}}",
-   "dur": 3.6,
-   "fala_ini": 0.19,
-   "fala_dur": 3.27,
-   "pausa": 0.14
+   "dur": 3.8,
+   "fala_ini": 0.36,
+   "fala_dur": 3.01,
+   "pausa": 0.43,
+   "tempos": [
+    0.36,
+    0.524,
+    0.852,
+    1.66,
+    1.792,
+    2.186,
+    2.318,
+    2.449,
+    2.581
+   ]
   },
   {
    "img": "/tmp/hist/sp_bg_capa.png",
@@ -99,10 +187,27 @@
    "unico": true,
    "ref": "— C. H. Spurgeon",
    "texto": "Talvez nunca uma alma tenha chegado tão perto da {{fornalha}} da loucura e saído {{ilesa.}}",
-   "dur": 5.55,
-   "fala_ini": 0.18,
-   "fala_dur": 5.21,
-   "pausa": 0.16
+   "dur": 5.8,
+   "fala_ini": 0.42,
+   "fala_dur": 5.01,
+   "pausa": 0.37,
+   "tempos": [
+    0.46,
+    1.24,
+    1.524,
+    1.807,
+    2.091,
+    2.375,
+    2.8,
+    2.942,
+    3.225,
+    3.367,
+    3.793,
+    3.935,
+    4.55,
+    4.692,
+    4.975
+   ]
   },
   {
    "video": "/tmp/s08/clips/6.mp4",
@@ -111,10 +216,20 @@
    "brilho": 0.7,
    "unico": true,
    "texto": "{{Envie}} para alguém que está atravessando uma {{noite_escura.}}",
-   "dur": 4.1,
-   "fala_ini": 0.13,
-   "fala_dur": 3.34,
-   "pausa": 0.63
+   "dur": 2.95,
+   "fala_ini": 0.45,
+   "fala_dur": 2.06,
+   "pausa": 0.44,
+   "tempos": [
+    0.45,
+    0.646,
+    0.842,
+    1.039,
+    1.137,
+    1.333,
+    1.823,
+    2.02
+   ]
   },
   {
    "img": "/tmp/cv/fim_emb_capa.png",

@@ -120,7 +120,10 @@ def main(rot_path, out):
         t_fala = dur - cena.get('pausa', .6)
         por_palavra = t_fala / max(nw, 1)
         # sincronia com narração: tempo de cada palavra proporcional ao tamanho
-        if cena.get('fala_dur'):
+        if cena.get('tempos') and len(cena['tempos']) == nw:
+            # tempo real de cada palavra, medido na narração (historia/alinhar.py)
+            starts = np.array(cena['tempos'], float)
+        elif cena.get('fala_dur'):
             ini = cena.get('fala_ini', .2); fd = cena['fala_dur']
             pes = np.array([len(w) + 2 for w, _ in toks], float); cum = np.concatenate([[0], np.cumsum(pes)]) / pes.sum()
             starts = ini + cum[:-1] * fd
