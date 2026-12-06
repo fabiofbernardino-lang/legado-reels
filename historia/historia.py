@@ -12,6 +12,12 @@ F_REG = ImageFont.truetype(RAIZ + 'fonts/SourceSerif4-500.ttf', 78)
 F_BOLD = ImageFont.truetype(RAIZ + 'fonts/SourceSerif4-600.ttf', 78)
 F_SMALL = ImageFont.truetype(RAIZ + 'fonts/SourceSerif4-500.ttf', 30)
 F_REF = ImageFont.truetype(RAIZ + 'fonts/SourceSerif4-600.ttf', 46)
+# estilo 'impacto' (padrão a partir de 06/12/2026, modelo enviado pelo Fabio):
+# maiúsculas em fonte condensada grossa (Anton), sem caixa, palavras surgindo uma a uma,
+# palavra falada em amarelo, texto pequeno centralizado um pouco abaixo do meio
+F_IMP = ImageFont.truetype(RAIZ + 'fonts/Anton-Regular.ttf', 66)
+AMARELO = (247, 208, 32)
+ESTILO = {'nome': 'classico'}
 BRANCO = (243, 238, 226); OURO = (233, 185, 76)
 
 
@@ -38,14 +44,20 @@ def tokens(texto):
 
 def chunks(toks, maxw=900, unico=False):
     """agrupa palavras em blocos de até 2 linhas (unico=True: um bloco só, várias linhas)"""
+    if ESTILO['nome'] == 'impacto':
+        maxw = 640
+        F_BOLD_ = F_IMP
+        toks = [(w.upper(), g) for w, g in toks]
+    else:
+        F_BOLD_ = F_BOLD
     blocos, linhas, linha = [], [], []
     if unico:
         for t in toks:
-            if linha and F_BOLD.getlength(' '.join(w for w, _ in linha + [t])) > maxw:
+            if linha and F_BOLD_.getlength(' '.join(w for w, _ in linha + [t])) > maxw:
                 linhas.append(linha); linha = []
             linha.append(t)
         return [linhas + [linha]]
-    def larg(ws): return F_BOLD.getlength(' '.join(w for w, _ in ws))
+    def larg(ws): return F_BOLD_.getlength(' '.join(w for w, _ in ws))
     for t in toks:
         if larg(linha + [t]) > maxw:
             linhas.append(linha); linha = [t]
@@ -61,7 +73,22 @@ def chunks(toks, maxw=900, unico=False):
     return [b for b in blocos if any(b)]
 
 
+def desenha_impacto(img, bloco, ativo_idx, y_centro):
+    d = ImageDraw.Draw(img)
+    lh = 80; n = len(bloco); y = y_centro - n * lh / 2; k = 0
+    for linha in bloco:
+        lw = F_IMP.getlength(' '.join(w for w, _ in linha)); x = (W - lw) / 2
+        for w, _ in linha:
+            if k > ativo_idx: break
+            cor = AMARELO if k == ativo_idx else BRANCO
+            d.text((x, y), w, font=F_IMP, fill=cor, stroke_width=2, stroke_fill=(0, 0, 0))
+            x += F_IMP.getlength(w + ' '); k += 1
+        y += lh
+
+
 def desenha_bloco(img, bloco, ativo_idx, y_centro):
+    if ESTILO['nome'] == 'impacto':
+        return desenha_impacto(img, bloco, ativo_idx, y_centro)
     d = ImageDraw.Draw(img)
     lh = 98
     n = len(bloco)
@@ -95,6 +122,7 @@ def escurecer(arr, y0, y1, forca=.65):
 
 def main(rot_path, out):
     rot = json.load(open(rot_path))
+    ESTILO['nome'] = rot.get('estilo', 'impacto')
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     ultimo = None
@@ -129,7 +157,7 @@ def main(rot_path, out):
             starts = ini + cum[:-1] * fd
         else:
             starts = np.arange(nw) * por_palavra
-        ypos = {'meio': 960, 'baixo': 1430, 'alto': 520}[cena.get('pos', 'meio')]
+        ypos = {'meio': 1130 if ESTILO['nome'] == 'impacto' else 960, 'baixo': 1430, 'alto': 520}[cena.get('pos', 'meio')]
         # índice global -> (bloco, idx local)
         mapa = []
         for bi, b in enumerate(blocos):
