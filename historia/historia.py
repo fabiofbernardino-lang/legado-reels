@@ -158,9 +158,9 @@ def main(rot_path, out):
                 pulse = max(0, np.sin(t * 9)) * .55
                 arr[..., 0] = arr[..., 0] * (1 + pulse) + 60 * pulse
                 arr[..., 1] *= (1 - .3 * pulse); arr[..., 2] *= (1 - .45 * pulse)
-            if t < .4 and ultimo is not None and rot.get('crossfade'):
+            if t < .4 and ultimo is not None and rot.get('crossfade') and not cena.get('sem_fade'):
                 a = t / .4; arr = arr * a + ultimo * (1 - a)
-            elif t < .3 and not rot.get('crossfade'):  # fade de entrada
+            elif t < .3 and not rot.get('crossfade') and not cena.get('sem_fade'):  # fade de entrada
                 arr *= t / .3
             base_sem_texto = arr
             img = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))

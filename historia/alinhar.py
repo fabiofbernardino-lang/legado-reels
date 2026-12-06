@@ -57,7 +57,7 @@ def silabas(w):
 
 def trechos(a, sr, t0, t1, thr=0.012, min_sil=0.09):
     """trechos de voz entre t0 e t1 (segundos) separados por silêncios >= min_sil"""
-    x = a[int(t0*sr):int(t1*sr)]
+    t0 = max(t0, 0.0); x = a[int(t0*sr):int(t1*sr)]
     hop = int(sr*0.01); n = len(x)//hop
     e = np.array([np.sqrt(np.mean(x[i*hop:(i+1)*hop]**2)) for i in range(n)])
     voz = e > thr

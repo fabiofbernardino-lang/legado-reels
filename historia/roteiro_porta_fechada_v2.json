@@ -1,0 +1,589 @@
+{
+ "crossfade": true,
+ "cenas": [
+  {
+   "img": "/tmp/pf/img/1.jpg",
+   "dur": 3.33,
+   "texto": "Nem toda porta {{fechada}} significa a {{rejeição}} de Deus.",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.22,
+   "fala_dur": 3.01,
+   "pausa": 0,
+   "tempos": [
+    0.22,
+    0.384,
+    0.713,
+    1.042,
+    1.536,
+    2.193,
+    2.358,
+    2.851,
+    3.016
+   ]
+  },
+  {
+   "img": "/tmp/pf/img/2.jpg",
+   "dur": 2.12,
+   "texto": "Às vezes, significa {{direção.}}",
+   "zoom": [
+    1.18,
+    1.02
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.15,
+   "fala_dur": 1.87,
+   "pausa": 0,
+   "tempos": [
+    0.15,
+    0.333,
+    0.94,
+    1.523
+   ]
+  },
+  {
+   "img": "/tmp/pf/img/3.jpg",
+   "dur": 2.32,
+   "texto": "Em {{Atos_16,}} Paulo e seus companheiros",
+   "zoom": [
+    1.0,
+    1.0549
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.16,
+   "fala_dur": 2.06,
+   "pausa": 0,
+   "ref": "Atos 16:6-10",
+   "tempos": [
+    0.16,
+    0.49,
+    1.3,
+    1.555,
+    1.683,
+    1.81
+   ]
+  },
+  {
+   "img": "/tmp/pf/img/3.jpg",
+   "dur": 1.85,
+   "texto": "queriam anunciar a Palavra na Ásia,",
+   "zoom": [
+    1.0549,
+    1.0986
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.75,
+   "pausa": 0,
+   "ref": "Atos 16:6-10",
+   "tempos": [
+    0.0,
+    0.255,
+    0.638,
+    0.765,
+    1.148,
+    1.275
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/pf/img/3.jpg",
+   "dur": 1.75,
+   "texto": "e depois tentaram ir à {{Bitínia.}}",
+   "zoom": [
+    1.0986,
+    1.14
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.65,
+   "pausa": 0,
+   "ref": "Atos 16:6-10",
+   "tempos": [
+    0.0,
+    0.144,
+    0.431,
+    0.862,
+    1.005,
+    1.149
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/pf/img/4.jpg",
+   "dur": 2.7,
+   "texto": "Mas o {{Espírito_Santo}} {{não_permitiu.}} Então...",
+   "zoom": [
+    1.0,
+    1.22
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.16,
+   "fala_dur": 2.44,
+   "pausa": 0,
+   "tempos": [
+    0.16,
+    0.311,
+    0.462,
+    1.367,
+    2.27
+   ]
+  },
+  {
+   "img": "/tmp/pf/img/5.jpg",
+   "dur": 1.621,
+   "texto": "Paulo recebeu a {{visão}} do homem",
+   "zoom": [
+    1.0,
+    1.0418
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.15,
+   "fala_dur": 1.371,
+   "pausa": 0,
+   "tempos": [
+    0.15,
+    0.417,
+    0.819,
+    0.952,
+    1.22,
+    1.354
+   ]
+  },
+  {
+   "img": "/tmp/pf/img/5.jpg",
+   "dur": 1.889,
+   "texto": "da {{Macedônia}} e entendeu que Deus",
+   "zoom": [
+    1.0418,
+    1.0906
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.789,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.134,
+    0.909,
+    1.072,
+    1.562,
+    1.726
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/pf/img/5.jpg",
+   "dur": 1.14,
+   "texto": "os chamava pra lá.",
+   "zoom": [
+    1.0906,
+    1.12
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.04,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.163,
+    0.653,
+    0.817
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/pf/img/6.jpg",
+   "dur": 0.89,
+   "texto": "Perceba:",
+   "zoom": [
+    1.0,
+    1.0179
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.15,
+   "fala_dur": 0.64,
+   "pausa": 0,
+   "tempos": [
+    0.15
+   ]
+  },
+  {
+   "img": "/tmp/pf/img/6.jpg",
+   "dur": 1.84,
+   "texto": "eles não {{inventaram}} uma profecia.",
+   "zoom": [
+    1.0179,
+    1.0548
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.74,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.253,
+    0.38,
+    0.887,
+    1.14
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/pf/img/6.jpg",
+   "dur": 2.3,
+   "texto": "Eles {{obedeceram}} à direção do Espírito,",
+   "zoom": [
+    1.0548,
+    1.1009
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 2.2,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.247,
+    0.866,
+    0.99,
+    1.361,
+    1.485
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/pf/img/6.jpg",
+   "dur": 1.95,
+   "texto": "em harmonia com a missão de {{Cristo.}}",
+   "zoom": [
+    1.1009,
+    1.14
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.85,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.164,
+    0.655,
+    0.818,
+    0.982,
+    1.309,
+    1.473
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/pf/img/7.jpg",
+   "dur": 1.27,
+   "texto": "Se uma porta fechou,",
+   "zoom": [
+    1.14,
+    1.1016
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.11,
+   "fala_dur": 1.06,
+   "pausa": 0,
+   "tempos": [
+    0.11,
+    0.239,
+    0.496,
+    0.753
+   ]
+  },
+  {
+   "img": "/tmp/pf/img/7.jpg",
+   "dur": 1.32,
+   "texto": "não conclua {{depressa.}}",
+   "zoom": [
+    1.1016,
+    1.0617
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.22,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.22,
+    0.66
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/pf/img/7.jpg",
+   "dur": 0.77,
+   "texto": "Ore.",
+   "zoom": [
+    1.0617,
+    1.0384
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 0.67,
+   "pausa": 0,
+   "tempos": [
+    0.0
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/pf/img/7.jpg",
+   "dur": 1.27,
+   "texto": "Examine a {{Palavra.}}",
+   "zoom": [
+    1.0384,
+    1.0
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.17,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.56,
+    0.7
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/pf/img/8.jpg",
+   "dur": 2.345,
+   "texto": "Busque conselho {{piedoso}} e espere a",
+   "zoom": [
+    1.0,
+    1.0691
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.14,
+   "fala_dur": 2.105,
+   "pausa": 0,
+   "tempos": [
+    0.14,
+    0.463,
+    0.948,
+    1.433,
+    1.595,
+    2.19
+   ]
+  },
+  {
+   "img": "/tmp/pf/img/8.jpg",
+   "dur": 1.725,
+   "texto": "direção do {{Espírito_Santo.}}",
+   "zoom": [
+    1.0691,
+    1.12
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.625,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.463,
+    0.618
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/pf/img/9.jpg",
+   "dur": 2.19,
+   "texto": "Deus não {{abandona}} quem está em Cristo.",
+   "zoom": [
+    1.0,
+    1.0782
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.14,
+   "fala_dur": 1.95,
+   "pausa": 0,
+   "tempos": [
+    0.14,
+    0.284,
+    0.428,
+    1.005,
+    1.149,
+    1.438,
+    1.582
+   ]
+  },
+  {
+   "img": "/tmp/pf/img/9.jpg",
+   "dur": 1.73,
+   "texto": "Ele continua {{guiando}} seus passos.",
+   "zoom": [
+    1.0782,
+    1.14
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.63,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.312,
+    0.78,
+    1.092,
+    1.248
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/pf/img/2.jpg",
+   "dur": 1.455,
+   "texto": "{{Salve}} este vídeo e {{envie}} para",
+   "zoom": [
+    1.0,
+    1.0541
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.15,
+   "fala_dur": 1.205,
+   "pausa": 0,
+   "tempos": [
+    0.15,
+    0.373,
+    0.597,
+    0.96,
+    1.059,
+    1.257
+   ]
+  },
+  {
+   "img": "/tmp/pf/img/2.jpg",
+   "dur": 1.775,
+   "texto": "alguém que está esperando uma {{resposta.}}",
+   "zoom": [
+    1.0541,
+    1.12
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.675,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.198,
+    0.297,
+    0.494,
+    0.89,
+    1.088
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/cv/fim_emb_capa.png",
+   "brilho": 1.0,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "unico": true,
+   "rodape": false,
+   "ref": "@legadoheroisdafe",
+   "texto": "{{Siga}} para mais histórias dos {{Heróis}} {{da}} {{Fé}}",
+   "dur": 2.6,
+   "fala_ini": 0.15,
+   "fala_dur": 1.2,
+   "pausa": 1.25
+  }
+ ]
+}
