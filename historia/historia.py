@@ -50,7 +50,8 @@ def kenburns(big, z, zmax, cx=.5, cy=.5):
     # z de 1..zmax: recorte proporcional
     cw, ch = W * zmax / z, H * zmax / z
     x0 = (big.width - cw) * cx; y0 = (big.height - ch) * cy
-    return big.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.BILINEAR)
+    # recorte com precisão de subpixel: movimento suave, sem tremidas
+    return big.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
 
 
 def tokens(texto):
@@ -191,7 +192,10 @@ def main(rot_path, out):
                     vlast = np.frombuffer(buf, np.uint8).reshape(H, W, 3)
                 arr = vlast.astype(np.float32)
             else:
-                fr = kenburns(big, z, zmax, cena.get('cx', .5), cena.get('cy', .5))
+                p_ = f / max(nf - 1, 1); e_ = p_ * p_ * (3 - 2 * p_)  # suavização (ease in-out)
+                def _lerp(v): return v[0] + (v[1] - v[0]) * e_ if isinstance(v, list) else v
+                # cx/cy aceitam [início, fim]: deslizamento de câmera junto com o zoom
+                fr = kenburns(big, z, zmax, _lerp(cena.get('cx', .5)), _lerp(cena.get('cy', .5)))
                 arr = np.asarray(fr).astype(np.float32)
             if cena.get('grade'):
                 arr = arr * vin
