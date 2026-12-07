@@ -1,0 +1,370 @@
+{
+ "crossfade": true,
+ "estilo": "impacto",
+ "cenas": [
+  {
+   "img": "/tmp/jo/img/sp_capa.png",
+   "dur": 2.56,
+   "texto": "Essa frase é mesmo de Charles Spurgeon?",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "cx": 0.5,
+   "cy": 0.55,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 1.0,
+   "fala_ini": 0.15,
+   "fala_dur": 2.31,
+   "pausa": 0,
+   "sem_fade": true,
+   "tempos": [
+    0.15,
+    0.532,
+    0.913,
+    1.104,
+    1.486,
+    1.677,
+    2.058
+   ]
+  },
+  {
+   "img": "/tmp/jo/img/1.jpg",
+   "dur": 1.864,
+   "texto": "A distância entre o problema e",
+   "zoom": [
+    1.15,
+    1.0903
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.12,
+   "fala_dur": 1.644,
+   "pausa": 0,
+   "tempos": [
+    0.12,
+    0.279,
+    0.754,
+    1.071,
+    1.23,
+    1.706
+   ]
+  },
+  {
+   "img": "/tmp/jo/img/1.jpg",
+   "dur": 1.745,
+   "texto": "a solução é a distância entre",
+   "zoom": [
+    1.0903,
+    1.0343
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.645,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.159,
+    0.635,
+    0.793,
+    0.952,
+    1.427
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/jo/img/1.jpg",
+   "dur": 1.071,
+   "texto": "o joelho e o chão.",
+   "zoom": [
+    1.0343,
+    1.0
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 0.971,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.158,
+    0.475,
+    0.634,
+    0.792
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/jo/img/sp_falsa.png",
+   "dur": 2.39,
+   "texto": "Ela circula com o nome de Spurgeon.",
+   "zoom": [
+    1.0,
+    1.0411
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 1.0,
+   "fala_ini": 0.11,
+   "fala_dur": 2.18,
+   "pausa": 0,
+   "tempos": [
+    0.11,
+    0.45,
+    0.96,
+    1.13,
+    1.3,
+    1.64,
+    1.81
+   ]
+  },
+  {
+   "img": "/tmp/jo/img/sp_falsa.png",
+   "dur": 1.1,
+   "texto": "Mas não é dele.",
+   "zoom": [
+    1.0411,
+    1.06
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 1.0,
+   "fala_ini": 0.0,
+   "fala_dur": 1.0,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.184,
+    0.368,
+    0.552
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/jo/img/4.jpg",
+   "dur": 2.46,
+   "texto": "Quem escreveu foi o pastor americano",
+   "zoom": [
+    1.0,
+    1.1031
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.12,
+   "fala_dur": 2.24,
+   "pausa": 0,
+   "tempos": [
+    0.12,
+    0.3,
+    0.84,
+    1.02,
+    1.2,
+    1.56
+   ]
+  },
+  {
+   "img": "/tmp/jo/img/4.jpg",
+   "dur": 0.88,
+   "texto": "Charles Stanley.",
+   "zoom": [
+    1.1031,
+    1.14
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 0.78,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.36
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/jo/img/2.jpg",
+   "dur": 1.66,
+   "texto": "E a frase é verdadeira:",
+   "zoom": [
+    1.16,
+    1.1067
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.12,
+   "fala_dur": 1.44,
+   "pausa": 0,
+   "tempos": [
+    0.12,
+    0.268,
+    0.416,
+    0.711,
+    0.859
+   ]
+  },
+  {
+   "img": "/tmp/jo/img/2.jpg",
+   "dur": 1.452,
+   "texto": "o caminho mais curto até a",
+   "zoom": [
+    1.1067,
+    1.06
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.352,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.13,
+    0.52,
+    0.65,
+    0.91,
+    1.26
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/jo/img/2.jpg",
+   "dur": 1.868,
+   "texto": "resposta passa pela oração.",
+   "zoom": [
+    1.06,
+    1.0
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.768,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.688,
+    0.994,
+    1.299
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/jo/img/3.jpg",
+   "dur": 2.12,
+   "texto": "Não fique ansioso por nada.",
+   "zoom": [
+    1.0,
+    1.0737
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.14,
+   "fala_dur": 1.88,
+   "pausa": 0,
+   "tempos": [
+    0.14,
+    0.328,
+    0.703,
+    1.267,
+    1.454
+   ]
+  },
+  {
+   "img": "/tmp/jo/img/3.jpg",
+   "dur": 1.33,
+   "texto": "Leve tudo a Deus.",
+   "zoom": [
+    1.0737,
+    1.12
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.23,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.47,
+    0.855,
+    1.048
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/jo/img/5.jpg",
+   "dur": 2.89,
+   "texto": "Envie para alguém que precisa orar hoje.",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "cx": 0.5,
+   "cy": 0.45,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.11,
+   "fala_dur": 2.68,
+   "pausa": 0,
+   "tempos": [
+    0.11,
+    0.436,
+    0.761,
+    1.087,
+    1.25,
+    1.739,
+    2.064
+   ]
+  },
+  {
+   "img": "/tmp/cv/fim_emb_capa.png",
+   "brilho": 1.0,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "unico": true,
+   "rodape": false,
+   "ref": "@legadoheroisdafe",
+   "texto": "Siga para mais histórias dos Heróis da Fé",
+   "dur": 2.6,
+   "fala_ini": 0.15,
+   "fala_dur": 1.2,
+   "pausa": 1.25
+  }
+ ]
+}
