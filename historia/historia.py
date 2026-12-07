@@ -17,6 +17,25 @@ F_REF = ImageFont.truetype(RAIZ + 'fonts/SourceSerif4-600.ttf', 46)
 # palavra falada em amarelo, texto pequeno centralizado um pouco abaixo do meio
 F_IMP = ImageFont.truetype(RAIZ + 'fonts/Anton-Regular.ttf', 66)
 AMARELO = (247, 208, 32)
+F_TIT = ImageFont.truetype(RAIZ + 'fonts/Anton-Regular.ttf', 104)
+
+
+def desenha_titulo(img, texto, y0=470):
+    """título FIXO do gancho (visível desde o 1º quadro): maiúsculas, {{palavra}} em amarelo, até 3 linhas"""
+    d = ImageDraw.Draw(img)
+    toks = [(w.replace('{{', '').replace('}}', '').upper(), w.startswith('{{') or w.endswith('}}')) for w in texto.split()]
+    linhas, lin = [], []
+    for t in toks:
+        if lin and F_TIT.getlength(' '.join(w for w, _ in lin + [t])) > 940: linhas.append(lin); lin = []
+        lin.append(t)
+    linhas.append(lin)
+    y = y0
+    for lin in linhas:
+        x = (W - F_TIT.getlength(' '.join(w for w, _ in lin))) / 2
+        for w, g in lin:
+            d.text((x, y), w, font=F_TIT, fill=AMARELO if g else BRANCO, stroke_width=4, stroke_fill=(0, 0, 0))
+            x += F_TIT.getlength(w + ' ')
+        y += 122
 ESTILO = {'nome': 'classico'}
 BRANCO = (243, 238, 226); OURO = (233, 185, 76)
 
@@ -181,6 +200,8 @@ def main(rot_path, out):
                 arr[..., 0] *= 1.04; arr[..., 2] *= 0.94
             arr *= cena.get('brilho', .62)
             arr = escurecer(arr, ypos - 300, ypos + 300, .55)
+            if cena.get('titulo'):
+                ty = cena.get('titulo_y', 470); arr = escurecer(arr, ty - 120, ty + 420, .6)
             fx = cena.get('fx')
             if fx == 'fogo':
                 pulse = max(0, np.sin(t * 9)) * .55
@@ -197,6 +218,8 @@ def main(rot_path, out):
             gi = max(0, int(np.searchsorted(starts, t, side='right')) - 1)
             bi, j = mapa[gi]
             desenha_bloco(img, blocos[bi], j, ypos)
+            if cena.get('titulo'):
+                desenha_titulo(img, cena['titulo'], cena.get('titulo_y', 470))
             if cena.get('rodape', True):
                 d = ImageDraw.Draw(img)
                 txt = 'LEGADO DA FÉ'
