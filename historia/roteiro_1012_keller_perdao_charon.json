@@ -1,0 +1,642 @@
+{
+ "crossfade": true,
+ "estilo": "impacto",
+ "cenas": [
+  {
+   "img": "/tmp/kl/img/1.jpg",
+   "dur": 2.01,
+   "texto": "Deus já te perdoou.",
+   "zoom": [
+    1.0,
+    1.0699
+   ],
+   "cx": [
+    0.4,
+    0.6
+   ],
+   "cy": 0.5,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 1.25,
+   "fala_ini": 0.3,
+   "fala_dur": 1.61,
+   "pausa": 0,
+   "titulo": "Você não consegue {{se perdoar?}}",
+   "titulo_y": 430,
+   "sem_fade": true,
+   "tempos": [
+    0.3,
+    0.54,
+    0.78,
+    1.02
+   ]
+  },
+  {
+   "img": "/tmp/kl/img/1.jpg",
+   "dur": 2.59,
+   "texto": "Mas você ainda não consegue se perdoar?",
+   "zoom": [
+    1.0699,
+    1.16
+   ],
+   "cx": [
+    0.4,
+    0.6
+   ],
+   "cy": 0.5,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 1.25,
+   "fala_ini": 0.0,
+   "fala_dur": 2.49,
+   "pausa": 0,
+   "titulo": "Você não consegue {{se perdoar?}}",
+   "titulo_y": 430,
+   "sem_fade": true,
+   "tempos": [
+    0.0,
+    0.179,
+    0.538,
+    0.896,
+    1.075,
+    1.612,
+    1.792
+   ]
+  },
+  {
+   "img": "/tmp/kl/img/kl_capa.png",
+   "dur": 2.9,
+   "texto": "O pastor Tim Keller explicou o porquê.",
+   "zoom": [
+    1.14,
+    1.0
+   ],
+   "cx": 0.5,
+   "cy": [
+    0.3,
+    0.45
+   ],
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 1.0,
+   "fala_ini": 0.38,
+   "fala_dur": 2.42,
+   "pausa": 0,
+   "tempos": [
+    0.38,
+    0.56,
+    0.92,
+    1.1,
+    1.67,
+    2.07,
+    2.203
+   ]
+  },
+  {
+   "img": "/tmp/kl/img/2.jpg",
+   "dur": 1.35,
+   "texto": "Quando alguém diz:",
+   "zoom": [
+    1.0,
+    1.0353
+   ],
+   "cx": [
+    0.35,
+    0.62
+   ],
+   "cy": 0.45,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.35,
+   "fala_dur": 0.9,
+   "pausa": 0,
+   "tempos": [
+    0.35,
+    0.662,
+    0.974
+   ]
+  },
+  {
+   "img": "/tmp/kl/img/2.jpg",
+   "dur": 2.02,
+   "texto": "eu sei que Deus me perdoa,",
+   "zoom": [
+    1.0353,
+    1.0882
+   ],
+   "cx": [
+    0.35,
+    0.62
+   ],
+   "cy": 0.45,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.92,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.24,
+    0.6,
+    0.8,
+    1.0,
+    1.2
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/kl/img/2.jpg",
+   "dur": 1.98,
+   "texto": "mas não consigo me perdoar,",
+   "zoom": [
+    1.0882,
+    1.14
+   ],
+   "cx": [
+    0.35,
+    0.62
+   ],
+   "cy": 0.45,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.88,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.205,
+    0.41,
+    1.025,
+    1.23
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/kl/img/kl_capa.png",
+   "dur": 1.93,
+   "texto": "é porque falhou com um ídolo,",
+   "zoom": [
+    1.0,
+    1.0781
+   ],
+   "cx": [
+    0.55,
+    0.45
+   ],
+   "cy": [
+    0.35,
+    0.25
+   ],
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 1.0,
+   "fala_ini": 0.33,
+   "fala_dur": 1.5,
+   "pausa": 0,
+   "tempos": [
+    0.33,
+    0.48,
+    0.78,
+    1.08,
+    1.23,
+    1.38
+   ]
+  },
+  {
+   "img": "/tmp/kl/img/kl_capa.png",
+   "dur": 1.681,
+   "texto": "cuja aprovação vale mais do que",
+   "zoom": [
+    1.0781,
+    1.1461
+   ],
+   "cx": [
+    0.55,
+    0.45
+   ],
+   "cy": [
+    0.35,
+    0.25
+   ],
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 1.0,
+   "fala_ini": 0.0,
+   "fala_dur": 1.581,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.306,
+    0.917,
+    1.223,
+    1.376,
+    1.529
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/kl/img/kl_capa.png",
+   "dur": 0.839,
+   "texto": "a de Deus.",
+   "zoom": [
+    1.1461,
+    1.18
+   ],
+   "cx": [
+    0.55,
+    0.45
+   ],
+   "cy": [
+    0.35,
+    0.25
+   ],
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 1.0,
+   "fala_ini": 0.0,
+   "fala_dur": 0.739,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.153,
+    0.306
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/kl/img/3.jpg",
+   "dur": 2.5,
+   "texto": "Talvez seja a opinião dos outros.",
+   "zoom": [
+    1.15,
+    1.0792
+   ],
+   "cx": 0.5,
+   "cy": [
+    0.3,
+    0.62
+   ],
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.43,
+   "fala_dur": 1.97,
+   "pausa": 0,
+   "tempos": [
+    0.43,
+    0.717,
+    1.005,
+    1.148,
+    1.579,
+    1.723
+   ]
+  },
+  {
+   "img": "/tmp/kl/img/3.jpg",
+   "dur": 1.552,
+   "texto": "Ou a imagem perfeita que você",
+   "zoom": [
+    1.0792,
+    1.0353
+   ],
+   "cx": 0.5,
+   "cy": [
+    0.3,
+    0.62
+   ],
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.452,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.105,
+    0.21,
+    0.525,
+    0.99,
+    1.177
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/kl/img/3.jpg",
+   "dur": 1.248,
+   "texto": "criou de si mesmo.",
+   "zoom": [
+    1.0353,
+    1.0
+   ],
+   "cx": 0.5,
+   "cy": [
+    0.3,
+    0.62
+   ],
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.148,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.188,
+    0.375,
+    0.563
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/kl/img/4.jpg",
+   "dur": 1.29,
+   "texto": "Mas na cruz,",
+   "zoom": [
+    1.0,
+    1.0313
+   ],
+   "cx": 0.5,
+   "cy": [
+    0.65,
+    0.35
+   ],
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.27,
+   "fala_dur": 0.92,
+   "pausa": 0,
+   "tempos": [
+    0.27,
+    0.5,
+    0.73
+   ]
+  },
+  {
+   "img": "/tmp/kl/img/4.jpg",
+   "dur": 2.52,
+   "texto": "Jesus pagou a dívida inteira.",
+   "zoom": [
+    1.0313,
+    1.0924
+   ],
+   "cx": 0.5,
+   "cy": [
+    0.65,
+    0.35
+   ],
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 2.42,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.32,
+    0.64,
+    0.8,
+    1.28
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/kl/img/4.jpg",
+   "dur": 2.015,
+   "texto": "Nenhuma condenação há para quem está",
+   "zoom": [
+    1.0924,
+    1.1412
+   ],
+   "cx": 0.5,
+   "cy": [
+    0.65,
+    0.35
+   ],
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.915,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.465,
+    1.085,
+    1.24,
+    1.55,
+    1.705
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/kl/img/4.jpg",
+   "dur": 0.775,
+   "texto": "em Cristo.",
+   "zoom": [
+    1.1412,
+    1.16
+   ],
+   "cx": 0.5,
+   "cy": [
+    0.65,
+    0.35
+   ],
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 0.675,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.155
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/kl/img/5.jpg",
+   "dur": 1.772,
+   "texto": "Se o Juiz do universo te",
+   "zoom": [
+    1.16,
+    1.1111
+   ],
+   "cx": [
+    0.45,
+    0.55
+   ],
+   "cy": 0.4,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.32,
+   "fala_dur": 1.352,
+   "pausa": 0,
+   "tempos": [
+    0.32,
+    0.481,
+    0.643,
+    0.804,
+    0.965,
+    1.611
+   ]
+  },
+  {
+   "img": "/tmp/kl/img/5.jpg",
+   "dur": 3.008,
+   "texto": "declarou perdoado, ninguém pode te condenar.",
+   "zoom": [
+    1.1111,
+    1.0281
+   ],
+   "cx": [
+    0.45,
+    0.55
+   ],
+   "cy": 0.4,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 2.908,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.484,
+    1.298,
+    1.618,
+    1.938,
+    2.098
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/kl/img/5.jpg",
+   "dur": 1.02,
+   "texto": "Nem você.",
+   "zoom": [
+    1.0281,
+    1.0
+   ],
+   "cx": [
+    0.45,
+    0.55
+   ],
+   "cy": 0.4,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 0.92,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.197
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/kl/img/save.png",
+   "dur": 2.4,
+   "texto": "Salve para lembrar quando a culpa voltar.",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "cx": 0.5,
+   "cy": 0.5,
+   "pos": "baixo",
+   "rodape": false,
+   "brilho": 1.0,
+   "fala_ini": 0.35,
+   "fala_dur": 1.95,
+   "pausa": 0,
+   "tempos": [
+    0.35,
+    0.627,
+    0.904,
+    1.181,
+    1.458,
+    1.596,
+    1.873
+   ]
+  },
+  {
+   "img": "/tmp/kl/img/6.jpg",
+   "dur": 1.737,
+   "texto": "E envie para alguém que carrega",
+   "zoom": [
+    1.0,
+    1.0675
+   ],
+   "cx": [
+    0.38,
+    0.62
+   ],
+   "cy": 0.45,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.22,
+   "fala_dur": 1.417,
+   "pausa": 0,
+   "tempos": [
+    0.22,
+    0.333,
+    0.557,
+    0.783,
+    1.008,
+    1.25
+   ]
+  },
+  {
+   "img": "/tmp/kl/img/6.jpg",
+   "dur": 1.863,
+   "texto": "uma culpa que Deus já apagou.",
+   "zoom": [
+    1.0675,
+    1.14
+   ],
+   "cx": [
+    0.38,
+    0.62
+   ],
+   "cy": 0.45,
+   "pos": "meio",
+   "rodape": false,
+   "brilho": 0.85,
+   "fala_ini": 0.0,
+   "fala_dur": 1.763,
+   "pausa": 0,
+   "tempos": [
+    0.0,
+    0.325,
+    0.649,
+    0.811,
+    0.974,
+    1.136
+   ],
+   "sem_fade": true
+  },
+  {
+   "img": "/tmp/cv/fim_emb_capa.png",
+   "brilho": 1.0,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "unico": true,
+   "rodape": false,
+   "ref": "@legadoheroisdafe",
+   "texto": "Siga para mais histórias dos Heróis da Fé",
+   "dur": 2.6,
+   "fala_ini": 0.15,
+   "fala_dur": 1.2,
+   "pausa": 1.25
+  }
+ ]
+}
