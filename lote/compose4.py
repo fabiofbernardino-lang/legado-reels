@@ -40,6 +40,9 @@ CSS="""html,body{margin:0;width:1080px;height:1920px;background:transparent}
 #a.c{justify-content:center} #a.l{left:70px;width:auto;color:#D9B867}
 #a .ln{display:inline-block;width:120px;height:2px;background:linear-gradient(90deg,rgba(217,184,103,0),rgba(217,184,103,.85))}
 #a .ln.r{background:linear-gradient(90deg,rgba(217,184,103,.85),rgba(217,184,103,0))}
+#a .et{font-family:SS6;font-style:normal;font-size:30px;letter-spacing:1.5px;color:#EDE4CF;white-space:nowrap}
+#a .et b{font-family:SS7;color:#F2C14E;font-weight:normal}
+#a .sep{font-family:SS5;font-style:normal;font-size:44px;color:rgba(217,184,103,.8);margin:0 -10px}
 #b{position:absolute;left:0;width:1080px;top:1808px;display:flex;justify-content:center;align-items:center;gap:28px;font-family:SS5;font-size:32px;color:rgba(236,224,196,.85);letter-spacing:9px}
 #b .ln{display:inline-block;width:120px;height:2px;background:rgba(217,184,103,.7)}"""
 def fmt(line):
@@ -59,8 +62,11 @@ def page(item,fs,body_bg=''):
     css=CSS.replace('__TOP__',str(item.get('top',560 if item.get('sem_foto') else 150))).replace('__AL__',al).replace('__FS__',str(fs))
     q="<div id='q'>"+"<br>".join(fmt(l) for l in item['linhas'])+"</div>"
     nm=item.get('nome') or AU[item['foto']]['nome']
-    if item.get('sem_autor'): a=''
-    elif al=='left': a=f"<div id='a' class='l'>— {nm}</div>"
+    # etiqueta "LEIA A LEGENDA COM ATENÇÃO!" (teste aprovado pelo Fabio em 09/12/2026)
+    et="<span class='et'>LEIA A LEGENDA COM <b>ATENÇÃO!</b></span>" if item.get('etiqueta') else ''
+    if item.get('sem_autor'): a=f"<div id='a' class='c'><span class='ln'></span>{et}<span class='ln r'></span></div>" if et else ''
+    elif al=='left': a=f"<div id='a' class='l'>— {nm}"+(f" <span class='sep'>|</span> {et}" if et else '')+"</div>"
+    elif et: a=f"<div id='a' class='c'><span class='ln'></span>{nm}<span class='sep'>|</span>{et}</div>"
     else: a=f"<div id='a' class='c'><span class='ln'></span>{nm}<span class='ln r'></span></div>"
     b="<div id='b'><span class='ln'></span>LEGADO DA FÉ<span class='ln'></span></div>"
     return f"<html><head><style>{FONTS}{CSS and css}</style></head><body {body_bg}>{q}{a}{b}</body></html>"
@@ -142,7 +148,7 @@ def build(item,outdir,pg):
         fs-=2
     AUT=int(m['bottom'])+22
     pg.evaluate(f"()=>{{const a=document.getElementById('a'); if(a) a.style.top='{AUT}px'}}")
-    abot=AUT+62 if not item.get('sem_autor') else int(m['bottom'])
+    abot=AUT+62 if (not item.get('sem_autor') or item.get('etiqueta')) else int(m['bottom'])
     if item.get('sem_foto'):
         # Reels sem retrato (ex.: autor vivo sem foto autorizada): frase no centro, emblema como marca-d'água atrás dela
         dx=0; pw=W; Pm=np.zeros((H,W,3)); MA=np.zeros((H,W))

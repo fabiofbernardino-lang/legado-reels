@@ -46,3 +46,4 @@ Próxima cor do rodízio (tema emblema): esmeralda.
 Nº 70 (Stott, dormir orando): a ideia é de Santa Teresinha, não de Stott; não usar com retrato de Stott.
 - 2026-12-09 | Reels de frase | FORA do banco viral (não há frase viral do autor) | Luiz Sayão | Graça não é um conceito teológico. Graça é o amor de Deus demonstrado em Cristo Jesus por nós. (pregação "A Teologia do Reino de Deus", IBNU) | emblema azul-real | sayao1 | entregue
 Próxima cor do rodízio (tema emblema): carmim.
+TESTE "LEIA A LEGENDA COM ATENÇÃO!" (aprovado pelo Fabio em 09/12/2026): etiqueta ao lado do nome (opção "etiqueta": true no compose4.py) em 2 ou 3 Reels de frase; comparar comentários, salvamentos e tempo de visualização com os Reels sem etiqueta por ~2 semanas antes de virar padrão.
