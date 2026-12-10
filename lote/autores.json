@@ -337,5 +337,16 @@
   "ref": 740,
   "m2_head_y": 83,
   "obs": "Foto enviada e autorizada pelo usuário em 04/12/2026 (autor vivo); src_hd ampliada 2x EDSR a partir de 553 px; recorte u2net_human_seg"
+ },
+ "sayao1": {
+  "nome": "Luiz Sayão",
+  "src": "ls1/src.png",
+  "mask": "ls1/mask.png",
+  "pw": 1000,
+  "ph": 1338,
+  "top": 700,
+  "dx": 0,
+  "ref": 740,
+  "obs": "foto enviada pelo Fabio em 09/12/2026 (retrato pensativo, mão no rosto); usar \"pw\": 1000 no item; autor VIVO: usar com crédito/autorização"
  }
 }
