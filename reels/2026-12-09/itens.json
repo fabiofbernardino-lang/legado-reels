@@ -1,0 +1,14 @@
+[
+{"id":"01_tozer_mao","foto":"tozer","tema":"emblema","paleta":"esmeralda","top":262,
+ "linhas":["Nenhum homem jamais","é o [[mesmo]] depois","que {{Deus}} põe a","{{mão}} sobre ele."]},
+{"id":"02_lewis_cruz","foto":"lewis","tema":"emblema","paleta":"purpura","top":262,"sem_autor":true,
+ "linhas":["“Se a [[cruz]] que você","carrega não te ensina","a {{amar,}} então não é","a mesma de {{Cristo.}}”"]},
+{"id":"03_spurgeon_pena","foto":"spurgeon","tema":"emblema","paleta":"azul-real","top":262,"sem_autor":true,
+ "linhas":["“Deus escreve com uma","[[pena]] que nunca borra,","fala com uma [[língua]]","que nunca erra, age","com uma {{mão}} que","nunca {{falha.}}”"]},
+{"id":"04_ravenhill_geracao","foto":"ravenhill","tema":"emblema","paleta":"carmim","top":262,"sem_autor":true,
+ "linhas":["“Esta geração de","{{pregadores}} será","responsável por esta","geração de {{pecadores.}}”"]},
+{"id":"05_muller_oracao","foto":"muller1","tema":"emblema","paleta":"esmeralda","top":262,"sem_autor":true,
+ "linhas":["“Somente uma vida","de {{oração}} pode","sustentar uma","vida de {{fé.}}”"]},
+{"id":"06_moody_graca","foto":"moody2b","tema":"emblema","paleta":"purpura","top":262,"sem_autor":true,
+ "linhas":["“Não há ninguém tão","[[bom]] que não precise","da {{graça,}} nem tão","[[mau]] que não possa","{{recebê-la.}}”"]}
+]
