@@ -27,7 +27,8 @@ Próxima cor do rodízio: oliva.
 - 2026-12-04 | manual | 69 (versão original BGEA) | Billy Graham | É preciso chegar ao fim de si mesmo para começar a viver. (Day by Day with Billy Graham, "The Sufficiency of Christ") | emblema carmim | graham3 | não | entregue
 - 2026-12-04 | manual | 41 | (sem nome; popularmente atribuída a Lutero, sem fonte primária) | "A paz, se possível. A verdade, a qualquer custo." | emblema esmeralda | lutero | não | entregue
 - 2026-12-04 | manual | 13 | (sem nome; popularmente atribuída a John Piper, redação não encontrada) | "Procure encontrar mais alegria em Deus do que em qualquer outra coisa no mundo." | emblema purpura | piper | não | entregue
-Próxima cor do rodízio (tema emblema): azul-real.
+- 2026-12-09 | Reels de frase | FORA do banco viral (não há frase viral do autor) | Luiz Sayão | Graça não é um conceito teológico. Graça é o amor de Deus demonstrado em Cristo Jesus por nós. (pregação "A Teologia do Reino de Deus", IBNU) | emblema azul-real | sayao1 | entregue
+Próxima cor do rodízio (tema emblema): carmim.
 - 2026-12-05 | manual | FORA do banco (série A história por trás da frase, piloto) | C. H. Spurgeon | Talvez nunca uma alma tenha chegado tão perto da fornalha da loucura e saído ilesa. (Autobiografia, cap. 50 – Surrey Gardens) | cenas animadas + emblema carmim | spurgeon | não | entregue
 - 2026-12-05 | manual | FORA do banco (narração original enviada pelo usuário) | C. H. Spurgeon | Melhor ser ensinado pelo sofrimento do que ser ensinado pelo pecado. (Sermão 704, Hezekiah and the Ambassadors, MTP vol. 12) | cenas animadas + emblema azul-real | spurgeon | não | entregue
 Próxima cor do rodízio (tema emblema): carmim.
@@ -43,4 +44,5 @@ Próxima cor do rodízio (tema emblema): esmeralda.
 - 2026-12-09 | Reels de frase (lote de 6) | 103 | (sem nome; popularmente atribuída a Müller, não encontrada) | "Somente uma vida de oração pode sustentar uma vida de fé." | emblema esmeralda | muller1 | entregue
 - 2026-12-09 | Reels de frase (lote de 6) | 10 | (sem nome; popularmente atribuída a Moody, não encontrada) | "Não há ninguém tão bom que não precise da graça, nem tão mau que não possa recebê-la." | emblema purpura | moody2b | entregue
 Nº 70 (Stott, dormir orando): a ideia é de Santa Teresinha, não de Stott; não usar com retrato de Stott.
-Próxima cor do rodízio (tema emblema): azul-real.
+- 2026-12-09 | Reels de frase | FORA do banco viral (não há frase viral do autor) | Luiz Sayão | Graça não é um conceito teológico. Graça é o amor de Deus demonstrado em Cristo Jesus por nós. (pregação "A Teologia do Reino de Deus", IBNU) | emblema azul-real | sayao1 | entregue
+Próxima cor do rodízio (tema emblema): carmim.
