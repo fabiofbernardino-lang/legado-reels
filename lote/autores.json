@@ -37,7 +37,8 @@
   "ph": 1203,
   "top": 725,
   "dx": 60,
-  "ref": 738
+  "ref": 738,
+  "head_gap": -30
  },
  "lutero": {
   "nome": "Martinho Lutero",

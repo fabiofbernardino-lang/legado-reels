@@ -169,7 +169,7 @@ def build(item,outdir,pg):
     for _ in range(item.get('erode',0)): mk2=mk2.filter(ImageFilter.MinFilter(3))
     mm=np.array(mk2.filter(ImageFilter.GaussianBlur(item.get('blur',1.4)))).astype(float)/255
     hy=item.get('head_y',c.get('m2_head_y',40))
-    ptop=abot+item.get('head_gap',75)-int(hy*pw/src.width); dx=(W-pw)//2+item.get('dx',0)
+    ptop=abot+item.get('head_gap',c.get('head_gap',75))-int(hy*pw/src.width); dx=(W-pw)//2+item.get('dx',0)
     Pm=np.zeros((H,W,3)); MA=np.zeros((H,W))
     y0=max(0,ptop); y1=min(H,ptop+ph); x0=max(0,dx); x1=min(W,dx+pw)
     Pm[y0:y1,x0:x1]=ca[y0-ptop:y1-ptop,x0-dx:x1-dx]; MA[y0:y1,x0:x1]=mm[y0-ptop:y1-ptop,x0-dx:x1-dx]
