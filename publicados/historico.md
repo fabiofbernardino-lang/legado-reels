@@ -50,5 +50,5 @@ Nº 70 (Stott, dormir orando): a ideia é de Santa Teresinha, não de Stott; nã
 - 2026-12-10 | Reels de frase (com etiqueta "LEIA A LEGENDA" – teste 1) | 45 | John Piper | Lembre-se: você tem uma única vida. Só isso. Você foi feito para Deus. Não a desperdice. (Don't Waste Your Life, 2003) | emblema carmim | piper | entregue
 Próxima cor do rodízio (tema emblema): esmeralda.
 TESTE "LEIA A LEGENDA COM ATENÇÃO!" (aprovado pelo Fabio em 09/12/2026): etiqueta ao lado do nome (opção "etiqueta": true no compose4.py) em 2 ou 3 Reels de frase; comparar comentários, salvamentos e tempo de visualização com os Reels sem etiqueta por ~2 semanas antes de virar padrão.
-- 2026-12-17 | Reels de frase (etiqueta "LEIA A LEGENDA" – teste 2) | 46 | (sem nome; popularmente atribuída a Billy Graham, não encontrada nos acervos da BGEA) | "A ansiedade faz parecer que somos órfãos; a paz mostra que temos um Pai." | emblema esmeralda | graham1 (máscara corrigida mask3b) | entregue
+- 2026-12-17 | Reels de frase (etiqueta "LEIA A LEGENDA" – teste 2) | 46 | (sem nome; popularmente atribuída a Billy Graham, não encontrada nos acervos da BGEA) | "A ansiedade faz parecer que somos órfãos; a paz mostra que temos um Pai." | emblema esmeralda | graham3 (pedido do Fabio: foto de cabelos brancos) | entregue
 Próxima cor do rodízio (tema emblema): purpura.
