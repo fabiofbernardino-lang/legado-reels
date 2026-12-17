@@ -54,7 +54,7 @@
  "graham1": {
   "nome": "Billy Graham",
   "src": "bg3/src.png",
-  "mask": "bg3/mask3.png",
+  "mask": "bg3/mask3b.png",
   "lo": 1,
   "crop": [
    230,
