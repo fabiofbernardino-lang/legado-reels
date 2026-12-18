@@ -56,3 +56,4 @@ Próxima cor do rodízio (tema emblema): purpura.
 - 2026-12-18 | Reels de frase (etiqueta "LEIA A LEGENDA" – teste 3, último do teste) | 19 | (sem nome; popularmente atribuída a Tim Keller, só em sites de citações) | "O orgulho é o monóxido de carbono do pecado. Ele mata você silenciosa e lentamente, sem que você sequer perceba." | emblema purpura | keller | entregue
 Próxima cor do rodízio (tema emblema): azul-real.
 TESTE ETIQUETA: 3 Reels feitos (Piper 10/12, Graham 17/12, Keller 18/12) – comparar comentários, salvamentos e tempo de visualização com os sem etiqueta em ~2 semanas.
+PADRÃO NOVO (pedido do Fabio em 17/12/2026): Reels de frase no limite máximo de altura (item com "top":215 e "head_gap":-25) e entrega SÓ da imagem PNG 1080x1920 (sem gerar MP4).
