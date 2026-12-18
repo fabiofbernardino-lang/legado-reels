@@ -53,3 +53,6 @@ TESTE "LEIA A LEGENDA COM ATENÇÃO!" (aprovado pelo Fabio em 09/12/2026): etiqu
 - 2026-12-17 | Reels de frase (etiqueta "LEIA A LEGENDA" – teste 2) | 46 | (sem nome; popularmente atribuída a Billy Graham, não encontrada nos acervos da BGEA) | "A ansiedade faz parecer que somos órfãos; a paz mostra que temos um Pai." | emblema esmeralda | graham3 (pedido do Fabio: foto de cabelos brancos) | entregue
 Próxima cor do rodízio (tema emblema): purpura.
 - 2026-12-17 | TESTE DE FORMATO (só imagens, retrato à esquerda + frase à direita, 1080x1440; skill NÃO alterada) | 20 frases do banco: nº 33, 76, 42, 90 (verificada, Ravenhill), 4, 23, 60, 72, 51, 107, 8, 104, 32, 101, 79, 43, 71, 120, 16, 58 | entregue em teste_quadros/
+- 2026-12-18 | Reels de frase (etiqueta "LEIA A LEGENDA" – teste 3, último do teste) | 19 | (sem nome; popularmente atribuída a Tim Keller, só em sites de citações) | "O orgulho é o monóxido de carbono do pecado. Ele mata você silenciosa e lentamente, sem que você sequer perceba." | emblema purpura | keller | entregue
+Próxima cor do rodízio (tema emblema): azul-real.
+TESTE ETIQUETA: 3 Reels feitos (Piper 10/12, Graham 17/12, Keller 18/12) – comparar comentários, salvamentos e tempo de visualização com os sem etiqueta em ~2 semanas.

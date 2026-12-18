@@ -48,7 +48,7 @@ CSS=f"""html,body{{margin:0;width:{W}px;height:{H}px}}
 #q{{font-family:SS6;font-size:{FS}px;line-height:1.13;color:#F6F1E6;letter-spacing:-0.8px;text-shadow:0 3px 14px rgba(0,0,0,.7)}}
 #q .g{{color:#EDB848;font-family:SS7}} #q .qm{{color:#EDB848;font-family:SS7}}
 .ln{{width:330px;height:2px;margin:34px 0 22px;background:linear-gradient(90deg,rgba(237,184,72,0),#EDB848,rgba(237,184,72,0))}}
-#n{{font-family:SS7;font-size:58px;color:#EDB848;line-height:1}}
+#n{{font-family:SS7;font-size:52px;color:#EDB848;line-height:1;white-space:nowrap}}
 #h{{font-family:SSI6;font-size:25px;color:#D9B867;margin-top:14px;letter-spacing:.3px}}"""
 def html(it,bgdata):
     q=fmt(it['frase'])
