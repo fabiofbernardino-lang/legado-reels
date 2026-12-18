@@ -1,0 +1,204 @@
+[
+ {
+  "id": "01_lewis_feridas",
+  "foto": "lewis",
+  "tema": "emblema",
+  "paleta": "carmim",
+  "top": 215,
+  "head_gap": 45,
+  "sem_autor": true,
+  "linhas": [
+   "“Quem cura todas",
+   "as {{feridas}} não",
+   "é o tempo,",
+   "é [[Jesus.]]”"
+  ],
+  "blur": 2.6
+ },
+ {
+  "id": "02_graham_oracao",
+  "foto": "graham2",
+  "tema": "emblema",
+  "paleta": "esmeralda",
+  "top": 215,
+  "head_gap": 45,
+  "sem_autor": true,
+  "linhas": [
+   "“Tudo que colocamos",
+   "nas mãos de Deus",
+   "em {{oração}} tem",
+   "solução, tem saída,",
+   "tem [[resposta!]]”"
+  ],
+  "blur": 2.6
+ },
+ {
+  "id": "03_spurgeon_divorcio",
+  "foto": "spurgeon",
+  "tema": "emblema",
+  "paleta": "purpura",
+  "top": 215,
+  "head_gap": 45,
+  "sem_autor": true,
+  "linhas": [
+   "“Pecado e inferno",
+   "estão casados, a",
+   "não ser que o",
+   "{{arrependimento}}",
+   "anuncie o [[divórcio.]]”"
+  ],
+  "blur": 2.6
+ },
+ {
+  "id": "04_wesley_chamas",
+  "foto": "wesley1",
+  "tema": "emblema",
+  "paleta": "azul-real",
+  "top": 215,
+  "head_gap": 45,
+  "sem_autor": true,
+  "linhas": [
+   "“Eu me coloco",
+   "em {{chamas,}}",
+   "e o povo vem",
+   "me ver [[queimar.]]”"
+  ],
+  "blur": 2.6
+ },
+ {
+  "id": "05_ravenhill_janelas",
+  "foto": "ravenhill",
+  "tema": "emblema",
+  "paleta": "carmim",
+  "top": 215,
+  "head_gap": 45,
+  "sem_autor": true,
+  "linhas": [
+   "“Assim que Deus abre",
+   "as janelas do [[céu]]",
+   "para nos abençoar,",
+   "o inimigo abre as",
+   "portas do [[inferno]]",
+   "para nos {{intimidar.}}”"
+  ],
+  "blur": 2.6
+ },
+ {
+  "id": "06_lutero_pregue",
+  "foto": "lutero",
+  "tema": "emblema",
+  "paleta": "esmeralda",
+  "top": 215,
+  "head_gap": 45,
+  "sem_autor": true,
+  "linhas": [
+   "“Pregue de tal modo",
+   "que, se as pessoas",
+   "não odiarem os",
+   "seus [[pecados]],",
+   "vão odiar {{você.}}”"
+  ],
+  "blur": 2.6
+ },
+ {
+  "id": "07_graham_sangra",
+  "foto": "graham4",
+  "tema": "emblema",
+  "paleta": "purpura",
+  "top": 215,
+  "head_gap": 45,
+  "sem_autor": true,
+  "linhas": [
+   "“O {{chamado}} vai",
+   "exigir tudo de você.",
+   "Até mesmo que",
+   "você fale de [[cura]]",
+   "enquanto [[sangra.]]”"
+  ],
+  "blur": 2.6
+ },
+ {
+  "id": "08_spurgeon_cadaver",
+  "foto": "spurgeon",
+  "tema": "emblema",
+  "paleta": "azul-real",
+  "top": 215,
+  "head_gap": 45,
+  "sem_autor": true,
+  "linhas": [
+   "“Um ministério",
+   "sem {{oração}} é",
+   "um [[cadáver]]",
+   "bem vestido.”"
+  ],
+  "blur": 2.6
+ },
+ {
+  "id": "09_lewis_quarto",
+  "foto": "lewis",
+  "tema": "emblema",
+  "paleta": "carmim",
+  "top": 215,
+  "head_gap": 45,
+  "sem_autor": true,
+  "linhas": [
+   "“Há um {{céu}} aberto",
+   "dentro de um",
+   "quarto fechado",
+   "quando começo",
+   "a [[orar.]]”"
+  ],
+  "blur": 2.6
+ },
+ {
+  "id": "10_wesley_morrer",
+  "foto": "wesley2",
+  "tema": "emblema",
+  "paleta": "esmeralda",
+  "top": 215,
+  "head_gap": 45,
+  "sem_autor": true,
+  "linhas": [
+   "“Todo cristão",
+   "deve estar pronto",
+   "para [[morrer]]",
+   "ou para {{pregar.}}”"
+  ],
+  "blur": 2.6
+ },
+ {
+  "id": "11_wilkerson_caos",
+  "foto": "wilkerson1",
+  "tema": "emblema",
+  "paleta": "purpura",
+  "top": 215,
+  "head_gap": 45,
+  "sem_autor": true,
+  "linhas": [
+   "“O mundo está",
+   "indo para o caos,",
+   "e a {{volta de Cristo}}",
+   "é a nossa única",
+   "[[esperança.]]”"
+  ],
+  "blur": 2.6
+ },
+ {
+  "id": "12_graham_rei",
+  "foto": "graham1",
+  "tema": "emblema",
+  "paleta": "azul-real",
+  "top": 215,
+  "head_gap": 150,
+  "sem_autor": true,
+  "linhas": [
+   "“Crendo ou não,",
+   "querendo ou não,",
+   "o {{Rei Jesus}}",
+   "está [[voltando.]]”"
+  ],
+  "blur": 2.6,
+  "pw": 1500,
+  "dx": 40
+ }
+]
