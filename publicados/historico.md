@@ -57,3 +57,5 @@ Próxima cor do rodízio (tema emblema): purpura.
 Próxima cor do rodízio (tema emblema): azul-real.
 TESTE ETIQUETA: 3 Reels feitos (Piper 10/12, Graham 17/12, Keller 18/12) – comparar comentários, salvamentos e tempo de visualização com os sem etiqueta em ~2 semanas.
 PADRÃO NOVO (pedido do Fabio em 17/12/2026): Reels de frase no limite máximo de altura (item com "top":215 e "head_gap":-25) e entrega SÓ da imagem PNG 1080x1920 (sem gerar MP4).
+- 2026-12-18 | Reels de frase (só imagem, altura máxima; sem etiqueta: head_gap 45 para não encostar na frase) | 11 | (sem nome; popularmente atribuída a A. W. Tozer, não encontrada nas obras) | "O homem que tem Deus como amigo e o céu como lar pode se dar ao luxo de sorrir diante do desastre." | emblema azul-real | tozer | entregue
+Próxima cor do rodízio (tema emblema): carmim.
