@@ -59,3 +59,16 @@ TESTE ETIQUETA: 3 Reels feitos (Piper 10/12, Graham 17/12, Keller 18/12) – com
 PADRÃO NOVO (pedido do Fabio em 17/12/2026): Reels de frase no limite máximo de altura (item com "top":215 e "head_gap":-25) e entrega SÓ da imagem PNG 1080x1920 (sem gerar MP4).
 - 2026-12-18 | Reels de frase (só imagem, altura máxima; sem etiqueta: head_gap 45 para não encostar na frase) | 11 | (sem nome; popularmente atribuída a A. W. Tozer, não encontrada nas obras) | "O homem que tem Deus como amigo e o céu como lar pode se dar ao luxo de sorrir diante do desastre." | emblema azul-real | tozer | entregue
 Próxima cor do rodízio (tema emblema): carmim.
+- 2026-12-18 | lote de 12 (só imagem) | 87 | (sem nome; popularmente atribuída a C. S. Lewis) | “Quem cura todas as feridas não é o tempo, é Jesus.” | emblema carmim | lewis | entregue
+- 2026-12-18 | lote de 12 (só imagem) | 85 | (sem nome; popularmente atribuída a Billy Graham) | “Tudo que colocamos nas mãos de Deus em oração tem solução, tem saída, tem resposta!” | emblema esmeralda | graham2 | entregue
+- 2026-12-18 | lote de 12 (só imagem) | 29 | (sem nome; popularmente atribuída a C. H. Spurgeon) | “Pecado e inferno estão casados, a não ser que o arrependimento anuncie o divórcio.” | emblema purpura | spurgeon | entregue
+- 2026-12-18 | lote de 12 (só imagem) | 112 | (sem nome; popularmente atribuída a John Wesley) | “Eu me coloco em chamas, e o povo vem me ver queimar.” | emblema azul-real | wesley1 | entregue
+- 2026-12-18 | lote de 12 (só imagem) | 47 | (sem nome; popularmente atribuída a Leonard Ravenhill) | “Assim que Deus abre as janelas do céu para nos abençoar, o inimigo abre as portas do inferno para nos intimidar.” | emblema carmim | ravenhill | entregue
+- 2026-12-18 | lote de 12 (só imagem) | 50 | (sem nome; popularmente atribuída a Martinho Lutero) | “Pregue de tal modo que, se as pessoas não odiarem os seus pecados, vão odiar você.” | emblema esmeralda | lutero | entregue
+- 2026-12-18 | lote de 12 (só imagem) | 56 | (sem nome; popularmente atribuída a Billy Graham) | “O chamado vai exigir tudo de você. Até mesmo que você fale de cura enquanto sangra.” | emblema purpura | graham4 | entregue
+- 2026-12-18 | lote de 12 (só imagem) | 24 | (sem nome; popularmente atribuída a C. H. Spurgeon) | “Um ministério sem oração é um cadáver bem vestido.” | emblema azul-real | spurgeon | entregue
+- 2026-12-18 | lote de 12 (só imagem) | 62 | (sem nome; popularmente atribuída a C. S. Lewis) | “Há um céu aberto dentro de um quarto fechado quando começo a orar.” | emblema carmim | lewis | entregue
+- 2026-12-18 | lote de 12 (só imagem) | 91 | (sem nome; popularmente atribuída a John Wesley) | “Todo cristão deve estar pronto para morrer ou para pregar.” | emblema esmeralda | wesley2 | entregue
+- 2026-12-18 | lote de 12 (só imagem) | 21 | (sem nome; popularmente atribuída a David Wilkerson) | “O mundo está indo para o caos, e a volta de Cristo é a nossa única esperança.” | emblema purpura | wilkerson1 | entregue
+- 2026-12-18 | lote de 12 (só imagem) | 59 | (sem nome; popularmente atribuída a Billy Graham) | “Crendo ou não, querendo ou não, o Rei Jesus está voltando.” | emblema azul-real | graham1 | entregue
+Próxima cor do rodízio (tema emblema): carmim.
